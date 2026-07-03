@@ -47,8 +47,6 @@ Senior Full-Stack Developer and Team Lead with **13+ years of commercial experie
 
 ---
 
----
-
 ## AI-Augmented Engineering
 
 I bring LLM tooling into the real engineering process, not as experiments:
@@ -62,14 +60,6 @@ I bring LLM tooling into the real engineering process, not as experiments:
 
 ## Professional Experience
 
-### Frontend Engineer — Dinav Oy
-*2025 – 2026 · Finland / Remote*
-
-- Designed and developed UI for radar and situational-awareness systems in React
-- Real-time streaming data visualization in React via WebSocket and WebGL
-- Event-driven architecture with RabbitMQ
-- Render performance optimization for high-frequency data streams; unit testing
-
 ### Senior Frontend Developer — CIAN
 *Jan 2024 – Present · Moscow / Remote*
 
@@ -80,7 +70,7 @@ I bring LLM tooling into the real engineering process, not as experiments:
 - Configured alerting and defined business SLOs for monitoring (Prometheus / Grafana / ELK): tracking availability and key product metrics
 
 ### Team Lead Frontend / Software Developer — SmartDeal.pro
-*Oct 2020 – Jan 2024 · Moscow / Remote*
+*2021 – Jan 2024 · Moscow / Remote*
 
 - Led the frontend team for high-tech products in the banking sector
 - Owned the delivery process: Scrum/Demo/Retro, estimations, on-schedule completion
@@ -91,6 +81,14 @@ I bring LLM tooling into the real engineering process, not as experiments:
 - React performance optimization: profiling, eliminating unnecessary re-renders, code splitting
 - Server-state management with React Query (caching, background data refetching)
 - **Stack:** React / Redux / React Query, Angular 9/10, TypeScript, native JavaScript, Git, Jira
+
+### Frontend Engineer — Dinav Oy
+*2020 – 2021 · Finland / Remote*
+
+- Designed and developed UI for radar and situational-awareness systems in React
+- Real-time streaming data visualization in React via WebSocket and WebGL
+- Event-driven architecture with RabbitMQ
+- Render performance optimization for high-frequency data streams; unit testing
 
 ### Contract Projects (Freelance)
 *2019 – 2020 · Remote*

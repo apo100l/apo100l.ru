@@ -99,7 +99,11 @@ final class Markdown
         // 1. Экранируем HTML, чтобы исходник не мог внедрить разметку.
         $text = htmlspecialchars($text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 
-        // 2. Ссылки [текст](url) — до автоссылок, чтобы не задваивать.
+        // 2. Inline-код `text` — до остальной разметки, чтобы её символы
+        //    внутри кода не интерпретировались.
+        $text = preg_replace('/`([^`]+)`/', '<code>$1</code>', $text);
+
+        // 3. Ссылки [текст](url) — до автоссылок, чтобы не задваивать.
         $text = preg_replace_callback(
             '/\[([^\]]+)\]\(([^)\s]+)\)/',
             static function (array $m): string {

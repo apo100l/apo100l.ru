@@ -47,8 +47,6 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 
 ---
 
----
-
 ## AI-Augmented инженерия
 
 Внедряю LLM-инструменты в реальный инженерный процесс, а не как эксперименты:
@@ -62,14 +60,6 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 
 ## Опыт работы
 
-### Frontend Engineer — Dinav Oy
-*2025 – 2026 · Финляндия / Remote*
-
-- Проектирование и разработка UI для радарных и ситуационных систем на React
-- Real-time визуализация потоковых данных в React через WebSocket и WebGL
-- Event-driven архитектура на RabbitMQ
-- Оптимизация производительности рендеринга под высокочастотные потоки данных; unit-тестирование
-
 ### Senior Frontend разработчик — CIAN
 *Янв 2024 – настоящее время · Москва / Remote*
 
@@ -80,7 +70,7 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 - Настройка алертов и выстраивание бизнес-SLO для мониторинга (Prometheus / Grafana / ELK): контроль доступности и ключевых метрик продукта
 
 ### Team Lead Frontend / Software Developer — SmartDeal.pro
-*Окт 2020 – Янв 2024 · Москва / Remote*
+*2021 – Янв 2024 · Москва / Remote*
 
 - Руководил frontend-командой над high-tech продуктами в банковском секторе
 - Владел процессом поставки: Scrum/Demo/Retro, оценки, обеспечение сроков
@@ -91,6 +81,14 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 - Оптимизация производительности React: профилирование, устранение лишних ре-рендеров, code splitting
 - Управление server-state через React Query (кэширование, фоновые обновления данных)
 - **Стек:** React / Redux / React Query, Angular 9/10, TypeScript, native JavaScript, Git, Jira
+
+### Frontend Engineer — Dinav Oy
+*2020 – 2021 · Финляндия / Remote*
+
+- Проектирование и разработка UI для радарных и ситуационных систем на React
+- Real-time визуализация потоковых данных в React через WebSocket и WebGL
+- Event-driven архитектура на RabbitMQ
+- Оптимизация производительности рендеринга под высокочастотные потоки данных; unit-тестирование
 
 ### Contract-проекты (фриланс)
 *2019 – 2020 · Remote*
