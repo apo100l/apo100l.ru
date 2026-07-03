@@ -24,6 +24,7 @@ a clean, responsive, print-to-PDF page.
 | [`docs/`](docs/) | Исходники CV, по файлу на язык |
 | [`docs/Aleksandr_Apostol_CV_RU.md`](docs/Aleksandr_Apostol_CV_RU.md) | CV на русском |
 | [`docs/Aleksandr_Apostol_CV_EN.md`](docs/Aleksandr_Apostol_CV_EN.md) | CV на английском |
+| [`docs/Aleksandr_Apostol_CV_EN_React.md`](docs/Aleksandr_Apostol_CV_EN_React.md) | CV на английском, React-акцент (для зарубежных компаний; на сайте не публикуется) |
 | [`src/Markdown.php`](src/Markdown.php) | Конвертер Markdown → HTML (без зависимостей) |
 | [`public_html/`](public_html/) | Web root |
 | [`public_html/index.php`](public_html/index.php) | Front controller |
