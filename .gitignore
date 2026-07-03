@@ -1,0 +1,27 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+*.log
+*.tmp
+/tmp/
+
+# PHP / Composer (на случай появления зависимостей)
+/vendor/
+composer.phar
+.phpunit.result.cache
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Docker local overrides
+docker-compose.override.yml

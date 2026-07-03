@@ -1,0 +1,131 @@
+# Александр Апостол
+
+**Team Lead / Senior Full-Stack разработчик**
+Frontend (React / Angular / Vue) · Backend (Node.js / PHP · Laravel) · DevOps & Observability
+
+📍 Санкт-Петербург · Тбилиси · удалённо
+📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
+📞 +7 911 024 94 04 · +995 595 004 964
+
+---
+
+## Профиль
+
+Senior Full-Stack разработчик и Team Lead с **13+ годами коммерческого опыта** (~10 лет frontend, ~5 лет backend). Веду кросс-функциональные команды и отвечаю за весь процесс поставки — оценка задач, планирование спринтов, code review, тестирование и релиз. Глубокая экспертиза в **React / TypeScript**, production-опыт с **Angular (до v20)** и **Vue**, а также **Node.js** и **PHP / Laravel** на бэкенде. Отдельная сильная зона — **DevOps и observability**: Docker, Kubernetes, CI/CD и настройка мониторинга (Prometheus, Grafana, ELK). Опыт в fintech, B2B, real-time системах, визуализации данных, медицинской и промышленной сферах. Активно внедряю **AI-инструменты разработки** (Claude Code, MCP-серверы, LLM-воркфлоу) в ежедневную инженерную работу для ускорения поставки и повышения качества кода.
+
+---
+
+## Ключевые сильные стороны
+
+- **Лидерство и владение процессами** — Scrum/Demo/Retro, оценка задач, поставка в срок, менторинг, культура code review
+- **Full-stack поставка** — фичи от базы данных до UI end-to-end
+- **Frontend** — экосистема React, поддержка Angular (7–20), включая legacy, Vue, сложные SPA с десятками экранов и тысячами пользователей
+- **Backend** — Node.js, PHP/Laravel, REST API, event-driven архитектура (RabbitMQ), оптимизация SQL
+- **DevOps & observability** — Docker, Kubernetes, CI/CD-пайплайны; мониторинг на Prometheus / Grafana / ELK (Elasticsearch + Kibana)
+- **AI-augmented инженерия** — LLM-инструменты, интеграции Model Context Protocol (MCP), AI-ассистированные аудиты и рефакторинг кода
+
+---
+
+## Технологический стек
+
+**Frontend:** React 16–19, Redux, TypeScript, Angular 7–20, Vue, Next.js, Vite, Tailwind CSS, shadcn/ui, Framer Motion, WebGL, HTML5, SCSS/SASS, Webpack, Gulp
+**Backend:** Node.js, PHP 5.x–8.x, Laravel, Symfony, Yii, CodeIgniter, Kohana, Zend, REST API, WebSockets, RabbitMQ
+**Базы данных:** MySQL, PostgreSQL, MongoDB · оптимизация SQL
+**CMS/CRM:** Bitrix, Joomla, Drupal, ModX
+**Тестирование:** Unit, E2E
+**DevOps / инфраструктура:** Docker, Kubernetes, CI/CD (сборка, деплой, пайплайны), Git, SVN, администрирование Unix/Linux, Jira, Trello
+**Мониторинг / observability:** Prometheus, Grafana, Elasticsearch, Kibana (ELK) — настройка, дашборды, анализ метрик и логов
+**AI-инструменты:** Claude Code, MCP-серверы (chrome-devtools-mcp, Context7), LLM-ассистированная разработка и аудит кода
+
+---
+
+## AI-Augmented инженерия
+
+Внедряю LLM-инструменты в реальный инженерный процесс, а не как эксперименты:
+
+- Настроил и использую **MCP-серверы** (Model Context Protocol) в Claude Code — интеграция `chrome-devtools-mcp` для отладки в браузере и `Context7` для актуальной документации по библиотекам прямо в контексте разработки
+- Провожу **AI-ассистированные аудиты кода** для бизнес-клиентов: анализ качества, поиск узких мест, рекомендации по оптимизации
+- Использую LLM-воркфлоу для генерации технической документации, рефакторинга legacy-модулей и ускорения рутинных задач разработки
+- Автоматизировал генерацию формальных документов (договоры, аддендумы) через Node.js-пайплайны
+
+---
+
+## Опыт работы
+
+### Frontend Engineer — Dinav Oy
+*2025 – 2026 · Финляндия / Remote*
+
+- Проектирование и разработка UI для радарных и ситуационных систем
+- Визуализация real-time потоковых данных
+- Event-driven архитектура на RabbitMQ
+- WebGL-визуализация; unit-тестирование
+
+### Senior Frontend разработчик — CIAN
+*Янв 2024 – настоящее время · Москва / Remote*
+
+- Разработка и поддержка frontend-приложений в fintech-домене
+- React + TypeScript, поддержка Angular (7–20), включая legacy
+- Scrum, code review, тестирование
+- Продукты с десятками экранов и тысячами пользователей
+
+### Team Lead Frontend / Software Developer — SmartDeal.pro
+*Окт 2020 – Янв 2024 · Москва / Remote*
+
+- Руководил frontend-командой над high-tech продуктами в банковском секторе
+- Владел процессом поставки: Scrum/Demo/Retro, оценки, обеспечение сроков
+- Коммуникация с системными аналитиками и дизайнерами
+- Code review, unit- и E2E-тестирование
+- Мигрировал frontend-модули на React + TypeScript; долгосрочная разработка продукта (3+ года)
+- **Стек:** React/Redux, Angular 9/10, TypeScript, native JavaScript, Git, Jira
+
+### Подработки / проектная занятость (параллельно)
+*2019 – 2020 · Remote*
+
+**Software Web Developer — LAMANTIN GROUP** *(Новосибирск)* — продукты в медицинской сфере
+React/Redux, native JavaScript, TypeScript, Git, Trello
+
+**Software Web Developer — Dislang** *(Латвия)* — транспорт / морские журналы (maritime logs)
+React/Redux, native JavaScript, TypeScript, Git, Trello, Unit/E2E
+
+**Software Web Developer — Medacom Technology** *(США)* — продукты в торговой сфере
+Angular 7/8, React, Next.js, TypeScript, Java/Spring, Tomcat, Git, Unix, CI
+
+### Software Web Developer — Lanit-Tercom
+*Май 2016 – Ноя 2019 · Санкт-Петербург*
+
+- Проекты: EMIAS / GPN / MDClone и другие
+- Scrum/Demo/Retro, оценки, поставка в срок, code review, unit- и E2E-тестирование
+- **Стек:** Angular, React/Redux, TypeScript, native JavaScript, Java/Spring, Tomcat, Git/SVN, Unix, CI
+
+### Software Web Developer — Electronic Components Ltd.
+*Янв 2012 – Май 2016 · Санкт-Петербург*
+
+- Разработка и поддержка e-commerce CRM-системы
+- Оценки, планирование сроков, коммуникация с аналитиками и дизайнерами
+- **Стек:** PHP 5.3–5.6, Laravel, SQL/MySQL/PostgreSQL, native JS, jQuery, Vue
+
+---
+
+## Собственная практика
+
+**ИП Апостол Александр Александрович** — веб-разработка и техническое консультирование
+Аудиты кода, оптимизация производительности, SEO/технические доработки и AI-ассистированная инженерия для бизнес-клиентов.
+
+---
+
+## Образование
+
+**Санкт-Петербургский политехнический университет Петра Великого**
+Инженер — Вычислительные машины, комплексы, системы и сети
+*Факультет технической кибернетики · 2008 – 2012*
+
+---
+
+## Языки
+
+- **Русский** — родной
+- **Английский** — A2/B1
+
+---
+
+*Рекомендации предоставляются по запросу.*
