@@ -2,6 +2,16 @@
 AddDefaultCharset UTF-8
 DirectoryIndex index.php
 
+# Маршрутизация: «/» → RU, «/en/» → EN. Реальные файлы отдаём как есть,
+# остальное — на фронт-контроллер, который разбирает язык из пути.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+    RewriteRule ^ index.php [L]
+</IfModule>
+
 <IfModule mod_headers.c>
     Header set X-Content-Type-Options "nosniff"
     Header set X-Frame-Options "SAMEORIGIN"
