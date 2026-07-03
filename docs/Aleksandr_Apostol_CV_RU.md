@@ -11,7 +11,7 @@ Frontend (React / Angular / Vue) · Backend (Node.js / PHP · Laravel) · DevOps
 
 ## Профиль
 
-Senior Full-Stack разработчик и Team Lead с **13+ годами коммерческого опыта** (~10 лет frontend, ~5 лет backend). Веду кросс-функциональные команды и отвечаю за весь процесс поставки — оценка задач, планирование спринтов, code review, тестирование и релиз. Глубокая экспертиза в **React / TypeScript**, production-опыт с **Angular (до v20)** и **Vue**, а также **Node.js** и **PHP / Laravel** на бэкенде. Отдельная сильная зона — **DevOps и observability**: Docker, Kubernetes, CI/CD и настройка мониторинга (Prometheus, Grafana, ELK). Опыт в fintech, B2B, real-time системах, визуализации данных, медицинской и промышленной сферах. Активно внедряю **AI-инструменты разработки** (Claude Code, MCP-серверы, LLM-воркфлоу) в ежедневную инженерную работу для ускорения поставки и повышения качества кода.
+Senior Full-Stack разработчик и Team Lead с **13+ годами коммерческого опыта** (~10 лет frontend, ~5 лет backend). Веду кросс-функциональные команды и отвечаю за весь процесс поставки — оценка задач, планирование спринтов, code review, тестирование и релиз. Глубокая экспертиза в **React / TypeScript** — оптимизация рендеринга и профилирование производительности, управление server-state (React Query), архитектура крупных приложений и дизайн-системы, SSR на Next.js, кастомные хуки и Suspense. Production-опыт с **Angular (до v20)** и **Vue**, а также **Node.js** и **PHP / Laravel** на бэкенде. Отдельная сильная зона — **DevOps и observability**: Docker, CI/CD и настройка мониторинга (Prometheus, Grafana, ELK). Опыт в fintech, B2B, real-time системах, визуализации данных, медицинской и промышленной сферах. Активно внедряю **AI-инструменты разработки** (Claude Code, MCP-серверы, LLM-воркфлоу) в ежедневную инженерную работу для ускорения поставки и повышения качества кода.
 
 ---
 
@@ -19,23 +19,33 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 
 - **Лидерство и владение процессами** — Scrum/Demo/Retro, оценка задач, поставка в срок, менторинг, культура code review
 - **Full-stack поставка** — фичи от базы данных до UI end-to-end
-- **Frontend** — экосистема React, поддержка Angular (7–20), включая legacy, Vue, сложные SPA с десятками экранов и тысячами пользователей
+- **React (глубоко)** — оптимизация рендеринга и профилирование (memo/useMemo/useCallback, борьба с ре-рендерами), server-state на React Query, SSR/Next.js, кастомные хуки и Suspense, архитектура и дизайн-системы
+- **Прочий Frontend** — Angular (7–20), включая legacy, Vue, сложные SPA с десятками экранов и тысячами пользователей
 - **Backend** — Node.js, PHP/Laravel, REST API, event-driven архитектура (RabbitMQ), оптимизация SQL
-- **DevOps & observability** — Docker, Kubernetes, CI/CD-пайплайны; мониторинг на Prometheus / Grafana / ELK (Elasticsearch + Kibana)
+- **DevOps & observability** — Docker, CI/CD-пайплайны; мониторинг на Prometheus / Grafana / ELK (Elasticsearch + Kibana)
 - **AI-augmented инженерия** — LLM-инструменты, интеграции Model Context Protocol (MCP), AI-ассистированные аудиты и рефакторинг кода
 
 ---
 
 ## Технологический стек
 
-**Frontend:** React 16–19, Redux, TypeScript, Angular 7–20, Vue, Next.js, Vite, Tailwind CSS, shadcn/ui, Framer Motion, WebGL, HTML5, SCSS/SASS, Webpack, Gulp
+**React-экосистема:** React 16–19, Redux / Redux Toolkit, React Query (TanStack Query), кастомные хуки, Suspense
+**Frontend (прочее):** TypeScript, Angular 7–20, Vue, Next.js (SSR/SSG), Vite, Tailwind CSS, shadcn/ui, Framer Motion, WebGL, HTML5, SCSS/SASS, Webpack, Gulp
 **Backend:** Node.js, PHP 5.x–8.x, Laravel, Symfony, Yii, CodeIgniter, Kohana, Zend, REST API, WebSockets, RabbitMQ
 **Базы данных:** MySQL, PostgreSQL, MongoDB · оптимизация SQL
 **CMS/CRM:** Bitrix, Joomla, Drupal, ModX
 **Тестирование:** Unit, E2E
-**DevOps / инфраструктура:** Docker, Kubernetes, CI/CD (сборка, деплой, пайплайны), Git, SVN, администрирование Unix/Linux, Jira, Trello
+**DevOps / инфраструктура:** Docker, CI/CD (сборка, деплой, пайплайны), Git, SVN, администрирование Unix/Linux, Jira, Trello
 **Мониторинг / observability:** Prometheus, Grafana, Elasticsearch, Kibana (ELK) — настройка, дашборды, анализ метрик и логов
 **AI-инструменты:** Claude Code, MCP-серверы (chrome-devtools-mcp, Context7), LLM-ассистированная разработка и аудит кода
+
+---
+
+## Ключевые навыки
+
+`React` · `TypeScript` · `JavaScript` · `Redux` · `React Query` · `Next.js` · `Node.js` · `Team Lead` · `Angular` · `Vue` · `PHP` · `Laravel` · `REST API` · `WebSocket` · `Git` · `Docker` · `CI/CD` · `Code Review` · `Scrum` · `Unit Testing` · `PostgreSQL` · `Fullstack` · `Fintech`
+
+---
 
 ---
 
@@ -55,10 +65,10 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 ### Frontend Engineer — Dinav Oy
 *2025 – 2026 · Финляндия / Remote*
 
-- Проектирование и разработка UI для радарных и ситуационных систем
-- Визуализация real-time потоковых данных
+- Проектирование и разработка UI для радарных и ситуационных систем на React
+- Real-time визуализация потоковых данных в React через WebSocket и WebGL
 - Event-driven архитектура на RabbitMQ
-- WebGL-визуализация; unit-тестирование
+- Оптимизация производительности рендеринга под высокочастотные потоки данных; unit-тестирование
 
 ### Senior Frontend разработчик — CIAN
 *Янв 2024 – настоящее время · Москва / Remote*
@@ -67,6 +77,7 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 - React + TypeScript, поддержка Angular (7–20), включая legacy
 - Scrum, code review, тестирование
 - Продукты с десятками экранов и тысячами пользователей
+- Настройка алертов и выстраивание бизнес-SLO для мониторинга (Prometheus / Grafana / ELK): контроль доступности и ключевых метрик продукта
 
 ### Team Lead Frontend / Software Developer — SmartDeal.pro
 *Окт 2020 – Янв 2024 · Москва / Remote*
@@ -76,19 +87,18 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 - Коммуникация с системными аналитиками и дизайнерами
 - Code review, unit- и E2E-тестирование
 - Мигрировал frontend-модули на React + TypeScript; долгосрочная разработка продукта (3+ года)
-- **Стек:** React/Redux, Angular 9/10, TypeScript, native JavaScript, Git, Jira
+- Спроектировал архитектуру крупного приложения и переиспользуемую дизайн-систему компонентов
+- Оптимизация производительности React: профилирование, устранение лишних ре-рендеров, code splitting
+- Управление server-state через React Query (кэширование, фоновые обновления данных)
+- **Стек:** React / Redux / React Query, Angular 9/10, TypeScript, native JavaScript, Git, Jira
 
-### Подработки / проектная занятость (параллельно)
+### Contract-проекты (фриланс)
 *2019 – 2020 · Remote*
 
-**Software Web Developer — LAMANTIN GROUP** *(Новосибирск)* — продукты в медицинской сфере
-React/Redux, native JavaScript, TypeScript, Git, Trello
+Серия независимых контрактов для клиентов из разных стран и доменов:
 
-**Software Web Developer — Dislang** *(Латвия)* — транспорт / морские журналы (maritime logs)
-React/Redux, native JavaScript, TypeScript, Git, Trello, Unit/E2E
-
-**Software Web Developer — Medacom Technology** *(США)* — продукты в торговой сфере
-Angular 7/8, React, Next.js, TypeScript, Java/Spring, Tomcat, Git, Unix, CI
+- **Dislang** *(Латвия)* — транспорт / морские журналы (maritime logs): React/Redux, TypeScript, native JavaScript, Git, Trello, Unit/E2E
+- **Medacom Technology** *(США)* — продукты в торговой сфере: Angular 7/8, React, Next.js, TypeScript, Java/Spring, Tomcat, Git, Unix, CI
 
 ### Software Web Developer — Lanit-Tercom
 *Май 2016 – Ноя 2019 · Санкт-Петербург*

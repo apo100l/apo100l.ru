@@ -11,7 +11,7 @@ Frontend (React / Angular / Vue) · Backend (Node.js / PHP · Laravel) · DevOps
 
 ## Profile
 
-Senior Full-Stack Developer and Team Lead with **13+ years of commercial experience** (~10 years frontend, ~5 years backend). Lead cross-functional teams and own the full delivery process — estimations, sprint planning, code review, testing and release. Deep expertise in **React / TypeScript**, production experience with **Angular (up to v20)** and **Vue**, plus **Node.js** and **PHP / Laravel** on the backend. A distinct strength area is **DevOps and observability**: Docker, Kubernetes, CI/CD, and monitoring setup (Prometheus, Grafana, ELK). Background across fintech, B2B, real-time systems, data visualization, medical and industrial domains. Actively integrate **AI-assisted development tools** (Claude Code, MCP servers, LLM-powered workflows) into day-to-day engineering to accelerate delivery and improve code quality.
+Senior Full-Stack Developer and Team Lead with **13+ years of commercial experience** (~10 years frontend, ~5 years backend). Lead cross-functional teams and own the full delivery process — estimations, sprint planning, code review, testing and release. Deep expertise in **React / TypeScript** — render optimization and performance profiling, server-state management (React Query), large-application architecture and design systems, SSR with Next.js, custom hooks and Suspense. Production experience with **Angular (up to v20)** and **Vue**, plus **Node.js** and **PHP / Laravel** on the backend. A distinct strength area is **DevOps and observability**: Docker, CI/CD, and monitoring setup (Prometheus, Grafana, ELK). Background across fintech, B2B, real-time systems, data visualization, medical and industrial domains. Actively integrate **AI-assisted development tools** (Claude Code, MCP servers, LLM-powered workflows) into day-to-day engineering to accelerate delivery and improve code quality.
 
 ---
 
@@ -19,23 +19,33 @@ Senior Full-Stack Developer and Team Lead with **13+ years of commercial experie
 
 - **Team leadership & process ownership** — Scrum/Demo/Retro, task estimation, on-time delivery, mentoring, code-review culture
 - **Full-stack delivery** — end-to-end features from database to UI
-- **Frontend** — React ecosystem, Angular (v7–v20) including legacy, Vue, complex SPAs with tens of screens and thousands of users
+- **React (deep)** — render optimization and profiling (memo/useMemo/useCallback, eliminating re-renders), server-state with React Query, SSR/Next.js, custom hooks and Suspense, architecture and design systems
+- **Other Frontend** — Angular (v7–v20) including legacy, Vue, complex SPAs with tens of screens and thousands of users
 - **Backend** — Node.js, PHP/Laravel, REST APIs, event-driven architecture (RabbitMQ), SQL optimization
-- **DevOps & observability** — Docker, Kubernetes, CI/CD pipelines; monitoring with Prometheus / Grafana / ELK (Elasticsearch + Kibana)
+- **DevOps & observability** — Docker, CI/CD pipelines; monitoring with Prometheus / Grafana / ELK (Elasticsearch + Kibana)
 - **AI-augmented engineering** — LLM tooling, Model Context Protocol (MCP) integrations, AI-assisted code audits and refactoring
 
 ---
 
 ## Tech Stack
 
-**Frontend:** React 16–19, Redux, TypeScript, Angular 7–20, Vue, Next.js, Vite, Tailwind CSS, shadcn/ui, Framer Motion, WebGL, HTML5, SCSS/SASS, Webpack, Gulp
+**React ecosystem:** React 16–19, Redux / Redux Toolkit, React Query (TanStack Query), custom hooks, Suspense
+**Frontend (other):** TypeScript, Angular 7–20, Vue, Next.js (SSR/SSG), Vite, Tailwind CSS, shadcn/ui, Framer Motion, WebGL, HTML5, SCSS/SASS, Webpack, Gulp
 **Backend:** Node.js, PHP 5.x–8.x, Laravel, Symfony, Yii, CodeIgniter, Kohana, Zend, REST APIs, WebSockets, RabbitMQ
 **Databases:** MySQL, PostgreSQL, MongoDB · SQL optimization
 **CMS/CRM:** Bitrix, Joomla, Drupal, ModX
 **Testing:** Unit, E2E
-**DevOps / Infrastructure:** Docker, Kubernetes, CI/CD (build, deploy, pipelines), Git, SVN, Unix/Linux administration, Jira, Trello
+**DevOps / Infrastructure:** Docker, CI/CD (build, deploy, pipelines), Git, SVN, Unix/Linux administration, Jira, Trello
 **Monitoring / Observability:** Prometheus, Grafana, Elasticsearch, Kibana (ELK) — setup, dashboards, metrics & log analysis
 **AI Tooling:** Claude Code, MCP servers (chrome-devtools-mcp, Context7), LLM-assisted development & code audits
+
+---
+
+## Key Skills
+
+`React.js` · `TypeScript` · `JavaScript` · `Redux` · `React Query` · `Next.js` · `Node.js` · `Team Leadership` · `Angular` · `Vue.js` · `PHP` · `Laravel` · `REST APIs` · `WebSockets` · `Git` · `Docker` · `CI/CD` · `Code Review` · `Scrum` · `Unit Testing` · `PostgreSQL` · `Full-Stack Development` · `Fintech`
+
+---
 
 ---
 
@@ -55,10 +65,10 @@ I bring LLM tooling into the real engineering process, not as experiments:
 ### Frontend Engineer — Dinav Oy
 *2025 – 2026 · Finland / Remote*
 
-- Designed and developed UI for radar and situational-awareness systems
-- Real-time streaming data visualization
+- Designed and developed UI for radar and situational-awareness systems in React
+- Real-time streaming data visualization in React via WebSocket and WebGL
 - Event-driven architecture with RabbitMQ
-- WebGL-based visualization; unit testing
+- Render performance optimization for high-frequency data streams; unit testing
 
 ### Senior Frontend Developer — CIAN
 *Jan 2024 – Present · Moscow / Remote*
@@ -67,6 +77,7 @@ I bring LLM tooling into the real engineering process, not as experiments:
 - React + TypeScript, Angular (v7–v20) including legacy
 - Scrum, code reviews, testing
 - Products with tens of screens used by thousands of users
+- Configured alerting and defined business SLOs for monitoring (Prometheus / Grafana / ELK): tracking availability and key product metrics
 
 ### Team Lead Frontend / Software Developer — SmartDeal.pro
 *Oct 2020 – Jan 2024 · Moscow / Remote*
@@ -76,19 +87,18 @@ I bring LLM tooling into the real engineering process, not as experiments:
 - Communication with system analysts and designers
 - Code reviews, unit & E2E testing
 - Migrated frontend modules to React + TypeScript; long-term product development (3+ years)
-- **Stack:** React/Redux, Angular 9/10, TypeScript, native JavaScript, Git, Jira
+- Designed large-application architecture and a reusable component design system
+- React performance optimization: profiling, eliminating unnecessary re-renders, code splitting
+- Server-state management with React Query (caching, background data refetching)
+- **Stack:** React / Redux / React Query, Angular 9/10, TypeScript, native JavaScript, Git, Jira
 
-### Contract / Project Work (parallel engagements)
+### Contract Projects (Freelance)
 *2019 – 2020 · Remote*
 
-**Software Web Developer — LAMANTIN GROUP** *(Novosibirsk)* — medical-domain products
-React/Redux, native JavaScript, TypeScript, Git, Trello
+A series of independent contracts for clients across different countries and domains:
 
-**Software Web Developer — Dislang** *(Latvia)* — transport / maritime logs
-React/Redux, native JavaScript, TypeScript, Git, Trello, Unit/E2E testing
-
-**Software Web Developer — Medacom Technology** *(USA)* — trade-sector products
-Angular 7/8, React, Next.js, TypeScript, Java/Spring, Tomcat, Git, Unix, CI
+- **Dislang** *(Latvia)* — transport / maritime logs: React/Redux, TypeScript, native JavaScript, Git, Trello, Unit/E2E testing
+- **Medacom Technology** *(USA)* — trade-sector products: Angular 7/8, React, Next.js, TypeScript, Java/Spring, Tomcat, Git, Unix, CI
 
 ### Software Web Developer — Lanit-Tercom
 *May 2016 – Nov 2019 · Saint Petersburg*
