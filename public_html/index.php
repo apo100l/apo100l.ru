@@ -27,28 +27,39 @@ const STRINGS = [
     'en' => ['download' => 'Download .md', 'print' => 'Print / PDF', 'switch' => 'Language'],
 ];
 
-/**
- * Определяем язык: ?lang → cookie → Accept-Language → по умолчанию.
- */
-function detect_language(): string
+/** Канонический путь языка: ru → «/», en → «/en/». */
+function lang_path(string $code): string
 {
-    if (isset($_GET['lang']) && isset(LANGUAGES[$_GET['lang']])) {
-        return $_GET['lang'];
-    }
+    return $code === 'en' ? '/en/' : '/';
+}
 
+/**
+ * Предпочитаемый язык посетителя (без учёта ?lang):
+ * сохранённая cookie → Accept-Language → язык по умолчанию.
+ */
+function preferred_language(): string
+{
     if (isset($_COOKIE['lang']) && isset(LANGUAGES[$_COOKIE['lang']])) {
         return $_COOKIE['lang'];
     }
 
     $accept = $_SERVER['HTTP_ACCEPT_LANGUAGE'] ?? '';
-    if (stripos($accept, 'ru') === 0 || preg_match('/(^|,)\s*ru\b/i', $accept)) {
-        return 'ru';
-    }
-    if (preg_match('/(^|,)\s*en\b/i', $accept)) {
+    if (preg_match('/(^|,)\s*en\b/i', $accept) && !preg_match('/(^|,)\s*ru\b/i', $accept)) {
         return 'en';
     }
 
     return DEFAULT_LANG;
+}
+
+/** Ставит cookie выбранного языка на год. */
+function remember_language(string $code): void
+{
+    setcookie('lang', $code, [
+        'expires'  => time() + 31536000,
+        'path'     => '/',
+        'httponly' => true,
+        'samesite' => 'Lax',
+    ]);
 }
 
 /**
@@ -101,17 +112,36 @@ function md_skills(string $md): array
     return [];
 }
 
-$lang = detect_language();
+// ===== Маршрутизация языка =====
+// URL:  «/» → RU (по умолчанию),  «/en/» → EN.
+$reqPath  = (string) parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
+$isEnPath = (bool) preg_match('#^/en(/|$)#', $reqPath);
+
+// 1. Явный выбор через ?lang= (переключатель языка): запоминаем и уводим
+//    на канонический путь языка — чтобы смена работала даже при старой cookie.
+if (isset($_GET['lang']) && isset(LANGUAGES[$_GET['lang']])) {
+    remember_language($_GET['lang']);
+    header('Location: ' . lang_path($_GET['lang']), true, 302);
+    exit;
+}
+
+if ($isEnPath) {
+    // 2. Явный путь /en/ — английская версия.
+    $lang = 'en';
+} else {
+    // 3. Корень «/» — применяем предпочтение посетителя.
+    $preferred = preferred_language();
+    if ($preferred === 'en') {
+        header('Location: /en/', true, 302);
+        exit;
+    }
+    $lang = 'ru';
+}
+
+remember_language($lang);
+
 $meta = LANGUAGES[$lang];
 $path = DOCS_DIR . '/' . $meta['file'];
-
-// Запоминаем выбор на год.
-setcookie('lang', $lang, [
-    'expires'  => time() + 31536000,
-    'path'     => '/',
-    'httponly' => true,
-    'samesite' => 'Lax',
-]);
 
 if (!is_file($path) || !is_readable($path)) {
     http_response_code(500);
@@ -148,7 +178,7 @@ $isHttps = (!empty($_SERVER['HTTPS']) && strtolower((string) $_SERVER['HTTPS']) 
 $scheme    = $isHttps ? 'https' : 'http';
 $host      = $_SERVER['HTTP_HOST'] ?? 'apo100l.ru';
 $baseUrl   = $scheme . '://' . $host;
-$canonical = $baseUrl . '/?lang=' . $lang;
+$canonical = $baseUrl . lang_path($lang);
 $avatarUrl = $baseUrl . '/assets/img/avatar.png';
 $ogImage   = $baseUrl . '/assets/img/og-' . $lang . '.png';   // соц-баннер 1200×630
 
@@ -256,7 +286,7 @@ $pageTitle = $seo['name'] . ' — ' . $seo['jobTitle'];
     <meta name="theme-color" content="#1565c0">
     <link rel="canonical" href="<?= htmlspecialchars($canonical, ENT_QUOTES) ?>">
     <?php foreach (LANGUAGES as $code => $info): ?>
-    <link rel="alternate" hreflang="<?= htmlspecialchars($info['locale'], ENT_QUOTES) ?>" href="<?= htmlspecialchars($baseUrl . '/?lang=' . $code, ENT_QUOTES) ?>">
+    <link rel="alternate" hreflang="<?= htmlspecialchars($info['locale'], ENT_QUOTES) ?>" href="<?= htmlspecialchars($baseUrl . lang_path($code), ENT_QUOTES) ?>">
     <?php endforeach; ?>
     <link rel="alternate" hreflang="x-default" href="<?= htmlspecialchars($baseUrl . '/', ENT_QUOTES) ?>">
 

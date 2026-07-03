@@ -40,12 +40,20 @@ directly reachable over HTTP. `index.php` reads them from disk via `../docs/`.
 
 ## How it works
 
-1. `index.php` detects the language: `?lang=` → `lang` cookie → `Accept-Language`
-   header → default (`ru`). See `LANGUAGES` / `DEFAULT_LANG` constants.
-2. It loads the matching `docs/*.md`, converts it with `Apo100l\Markdown::toHtml()`,
+1. Clean URLs: `/` = RU (default), `/en/` = EN. `public_html/.htaccess` rewrites
+   every non-file request to `index.php`, which reads the language from the path
+   (`preg_match('#^/en(/|$)#', REQUEST_URI)`). **Requires mod_rewrite.**
+2. Language routing in `index.php`:
+   - `?lang=ru|en` = explicit switch: sets the `lang` cookie and 302-redirects to
+     the language's canonical path (`lang_path()`), so switching works even with a
+     stale cookie.
+   - `/en/` → EN directly.
+   - `/` → `preferred_language()` (cookie → `Accept-Language`); if EN is preferred,
+     302 → `/en/`, otherwise serve RU. The resolved language is stored in the cookie.
+3. It loads the matching `docs/*.md`, converts it with `Apo100l\Markdown::toHtml()`,
    and renders it inside the page template.
-3. `?download=1` streams the raw Markdown of the current language as an attachment.
-4. Content is edited by editing the Markdown in `docs/` — no code changes needed.
+4. `?download=1` streams the raw Markdown of the current language as an attachment.
+5. Content is edited by editing the Markdown in `docs/` — no code changes needed.
 
 ## SEO
 

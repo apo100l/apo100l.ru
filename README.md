@@ -10,7 +10,8 @@ a clean, responsive, print-to-PDF page.
 
 ## Возможности / Features
 
-- 🌐 Автовыбор языка: `?lang=` → cookie → `Accept-Language` → `ru` по умолчанию
+- 🌐 ЧПУ по языку: `/` — русская версия, `/en/` — английская
+- 🧭 Автоопределение языка (cookie → `Accept-Language`) и 302-редирект на нужную версию; выбор сохраняется в cookie
 - 📝 Контент правится в Markdown — код трогать не нужно
 - ⬇️ Скачивание исходного `.md`: `?download=1`
 - 🖨️ Печать / экспорт в PDF (кнопка + print-стили)
@@ -42,10 +43,9 @@ Docker (Apache + PHP 7.3, как на хостинге):
 docker compose up --build
 ```
 
-- http://localhost:8080 — язык по браузеру
-- http://localhost:8080/?lang=en — английский
-- http://localhost:8080/?lang=ru — русский
-- http://localhost:8080/?download=1 — скачать `.md`
+- http://localhost:8080/ — русская версия (или редирект на `/en/` по языку браузера)
+- http://localhost:8080/en/ — английская версия
+- `?lang=ru` / `?lang=en` — переключатель: ставит cookie и ведёт на канонический путь
 
 Без Docker (встроенный сервер PHP):
 
@@ -60,6 +60,8 @@ php -S localhost:8000 -t public_html
 3. Каталоги `docs/` и `src/` должны лежать **рядом** с `public_html/`
    (на уровень выше корня сайта) — `index.php` читает их через `../`.
 4. Версия PHP на TimeWeb — **7.3+**. Composer и сборка не нужны.
+5. Нужен включённый **mod_rewrite** (для ЧПУ `/` и `/en/`) — на TimeWeb он есть,
+   `.htaccess` в `public_html/` уже настроен.
 
 > Локальный Docker воспроизводит стек TimeWeb (Apache + PHP 7.3), чтобы
 > поведение совпадало с продакшеном.
