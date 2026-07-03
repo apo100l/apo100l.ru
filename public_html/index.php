@@ -51,6 +51,56 @@ function detect_language(): string
     return DEFAULT_LANG;
 }
 
+/**
+ * Возвращает содержимое секции Markdown по заголовку `## Heading`
+ * (до следующего заголовка `## ...`).
+ */
+function md_section(string $md, string $heading): string
+{
+    // Только реальные переводы строк: \R без /u матчит и байт 0x85,
+    // который встречается внутри кириллицы (напр. «х» = D1 85), и режет UTF-8.
+    $lines = preg_split('/\r\n|\r|\n/', $md);
+    $out   = [];
+    $in    = false;
+    foreach ($lines as $line) {
+        if (preg_match('/^##\s+(.+?)\s*$/', $line, $m)) {
+            if ($in) {
+                break; // следующий раздел — конец текущего
+            }
+            if (mb_strtolower(trim($m[1]), 'UTF-8') === mb_strtolower($heading, 'UTF-8')) {
+                $in = true;
+            }
+            continue;
+        }
+        if ($in) {
+            $out[] = $line;
+        }
+    }
+    return trim(implode("\n", $out));
+}
+
+/** Убирает Markdown-разметку, оставляя чистый текст в одну строку. */
+function md_to_plain(string $md): string
+{
+    $t = preg_replace('/`([^`]+)`/', '$1', $md);              // inline-код
+    $t = preg_replace('/\*\*(.+?)\*\*/s', '$1', $t);          // жирный
+    $t = preg_replace('/\*(.+?)\*/s', '$1', $t);              // курсив
+    $t = preg_replace('/\[([^\]]+)\]\([^)]*\)/', '$1', $t);   // ссылки
+    // \s без /u матчит только ASCII-пробелы (внутри UTF-8 их не бывает),
+    // поэтому многобайтовые символы не рвутся, а PCRE не падает в null.
+    $t = preg_replace('/\s+/', ' ', (string) $t);
+    return trim((string) $t);
+}
+
+/** Извлекает список навыков из секции «Ключевые навыки» (элементы в `backticks`). */
+function md_skills(string $md): array
+{
+    if (preg_match_all('/`([^`]+)`/', $md, $m)) {
+        return array_values(array_filter(array_map('trim', $m[1])));
+    }
+    return [];
+}
+
 $lang = detect_language();
 $meta = LANGUAGES[$lang];
 $path = DOCS_DIR . '/' . $meta['file'];
@@ -127,8 +177,11 @@ $seoData = [
         'region'      => 'Тбилиси · удалённо',
         'ogLocale'    => 'ru_RU',
         'alma'        => 'Санкт-Петербургский политехнический университет Петра Великого',
-        'keywords'    => 'Александр Апостол, Full-Stack разработчик, Team Lead, React, TypeScript, Angular, Vue, Node.js, PHP, Laravel, DevOps, Docker, Kubernetes, резюме, CV',
-        'description' => 'Senior Full-Stack разработчик и Team Lead с 13+ годами коммерческого опыта (~10 лет frontend, ~5 лет backend). Веду кросс-функциональные команды и отвечаю за весь процесс поставки — оценка задач, планирование спринтов, code review, тестирование и релиз. Глубокая экспертиза в React / TypeScript, production-опыт с Angular (до v20) и Vue, а также Node.js и PHP / Laravel на бэкенде. Отдельная сильная зона — DevOps и observability: Docker, Kubernetes, CI/CD и настройка мониторинга (Prometheus, Grafana, ELK). Опыт в fintech, B2B, real-time системах, визуализации данных, медицинской и промышленной сферах. Активно внедряю AI-инструменты разработки (Claude Code, MCP-серверы, LLM-воркфлоу) в ежедневную инженерную работу для ускорения поставки и повышения качества кода.',
+        'secProfile'  => 'Профиль',
+        'secSkills'   => 'Ключевые навыки',
+        // Фолбэк, если секцию не удалось распарсить.
+        'keywords'    => 'Александр Апостол, Full-Stack разработчик, Team Lead, резюме, CV',
+        'description' => 'Senior Full-Stack разработчик и Team Lead с 13+ годами коммерческого опыта.',
     ],
     'en' => [
         'name'        => 'Aleksandr Apostol',
@@ -137,14 +190,27 @@ $seoData = [
         'region'      => 'Tbilisi · Remote',
         'ogLocale'    => 'en_US',
         'alma'        => 'Peter the Great St. Petersburg Polytechnic University',
-        'keywords'    => 'Aleksandr Apostol, Full-Stack Developer, Team Lead, React, TypeScript, Angular, Vue, Node.js, PHP, Laravel, DevOps, Docker, Kubernetes, resume, CV',
-        'description' => 'Senior Full-Stack Developer and Team Lead with 13+ years of commercial experience (~10 years frontend, ~5 years backend). Lead cross-functional teams and own the full delivery process — estimations, sprint planning, code review, testing and release. Deep expertise in React / TypeScript, production experience with Angular (up to v20) and Vue, plus Node.js and PHP / Laravel on the backend. A distinct strength area is DevOps and observability: Docker, Kubernetes, CI/CD, and monitoring setup (Prometheus, Grafana, ELK). Background across fintech, B2B, real-time systems, data visualization, medical and industrial domains. Actively integrate AI-assisted development tools (Claude Code, MCP servers, LLM-powered workflows) into day-to-day engineering to accelerate delivery and improve code quality.',
+        'secProfile'  => 'Profile',
+        'secSkills'   => 'Key Skills',
+        // Фолбэк, если секцию не удалось распарсить.
+        'keywords'    => 'Aleksandr Apostol, Full-Stack Developer, Team Lead, resume, CV',
+        'description' => 'Senior Full-Stack Developer and Team Lead with 13+ years of commercial experience.',
     ],
 ];
 $seo = $seoData[$lang];
 
-// Короткое описание для og/twitter (первое предложение профиля).
-$shortDesc = trim(explode('.', $seo['description'])[0]) . '.';
+// description — из секции «Профиль» резюме (чистый текст).
+$profileText = md_to_plain(md_section($source, $seo['secProfile']));
+if ($profileText !== '') {
+    $seo['description'] = $profileText;
+}
+
+// keywords — из секции «Ключевые навыки» (+ имя для брендового запроса).
+$skills = md_skills(md_section($source, $seo['secSkills']));
+if ($skills !== []) {
+    $seo['keywords'] = implode(', ', array_merge([$seo['name']], $skills));
+    $knowsAbout      = $skills;   // те же навыки в Schema.org Person
+}
 
 // Schema.org Person (JSON-LD).
 $personLd = [
@@ -199,7 +265,7 @@ $pageTitle = $seo['name'] . ' — ' . $seo['jobTitle'];
     <meta property="og:site_name" content="apo100l.ru">
     <meta property="og:locale" content="<?= htmlspecialchars($seo['ogLocale'], ENT_QUOTES) ?>">
     <meta property="og:title" content="<?= htmlspecialchars($pageTitle, ENT_QUOTES) ?>">
-    <meta property="og:description" content="<?= htmlspecialchars($shortDesc, ENT_QUOTES) ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($seo['description'], ENT_QUOTES) ?>">
     <meta property="og:url" content="<?= htmlspecialchars($canonical, ENT_QUOTES) ?>">
     <meta property="og:image" content="<?= htmlspecialchars($ogImage, ENT_QUOTES) ?>">
     <meta property="og:image:type" content="image/png">
@@ -213,7 +279,7 @@ $pageTitle = $seo['name'] . ' — ' . $seo['jobTitle'];
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?= htmlspecialchars($pageTitle, ENT_QUOTES) ?>">
-    <meta name="twitter:description" content="<?= htmlspecialchars($shortDesc, ENT_QUOTES) ?>">
+    <meta name="twitter:description" content="<?= htmlspecialchars($seo['description'], ENT_QUOTES) ?>">
     <meta name="twitter:image" content="<?= htmlspecialchars($ogImage, ENT_QUOTES) ?>">
     <meta name="twitter:image:alt" content="<?= htmlspecialchars($pageTitle, ENT_QUOTES) ?>">
 

@@ -51,7 +51,16 @@ directly reachable over HTTP. `index.php` reads them from disk via `../docs/`.
 
 All SEO lives in `public_html/index.php`:
 
-- Per-language name / jobTitle / description / keywords / locale in `$seoData`.
+- Per-language name / jobTitle / locale / section headings in `$seoData`.
+- `description` is parsed live from the CV's **Profile** section and `keywords`
+  from the **Key Skills** section (`md_section()` + `md_to_plain()` / `md_skills()`);
+  `$seoData[...]['description'|'keywords']` are only fallbacks. `og:description`
+  and `twitter:description` equal the full `description`.
+- ⚠️ Split Markdown by `/\r\n|\r|\n/`, **never `\R`** without `/u`: `\R` also
+  matches byte `0x85`, which occurs inside Cyrillic (e.g. «х» = `D1 85`) and
+  corrupts UTF-8.
+- An extra `docs/Aleksandr_Apostol_CV_EN_React.md` (React-focused EN CV) is kept
+  for reference only and is **not** wired into the site.
 - Shared contacts (email, phones, Telegram, LinkedIn) in `$contacts`; skills in
   `$knowsAbout`.
 - The `<head>` emits meta description/keywords, canonical, `hreflang` alternates
