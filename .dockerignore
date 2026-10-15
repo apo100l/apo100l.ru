@@ -1,7 +1,14 @@
 .git
 .idea
-docker-compose.yml
-Dockerfile
-.dockerignore
+.vscode
+node_modules
+coverage
+.env
+.env.*
+*.log
+test
+tmp
 README.md
+AGENTS.md
 CLAUDE.md
+docker-compose*.yml

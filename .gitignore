@@ -25,3 +25,7 @@ composer.phar
 
 # Docker local overrides
 docker-compose.override.yml
+
+# Node.js
+node_modules/
+coverage/
