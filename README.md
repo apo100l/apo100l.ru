@@ -80,7 +80,28 @@ React-компоненты используют `createElement`, поэтому 
 
 Новая версия требует Node.js либо Docker. Прежняя схема загрузки PHP-файлов
 на shared-хостинг больше не подходит; нужен Node.js-хостинг или VPS с reverse proxy.
-Текущий сервер автоматически не обновляется.
+Сервер автоматически не обновляется после push.
+
+### Стек на app.apo100l
+
+Проект находится в `/home/apo100l/app/apo100l.ru`. Отдельный Compose-стек
+`apo100l-ru` подключается к существующей сети `traefik_edge`. Traefik принимает
+запросы на `https://apo100l.ru`, перенаправляет HTTP на HTTPS и получает сертификат
+через resolver `letsencrypt`. A-запись `apo100l.ru` должна указывать на
+`185.221.155.18`; если есть AAAA-запись, она также должна вести на этот сервер.
+Порт Node.js наружу не публикуется; исходники и watch-режим не монтируются.
+
+Развёртывание и обновление после push:
+
+```bash
+ssh app.apo100l
+cd /home/apo100l/app/apo100l.ru
+git pull --ff-only
+docker compose -f docker-compose.prod.yml up -d --build --wait
+docker compose -f docker-compose.prod.yml ps
+```
+
+### Самостоятельный запуск образа
 
 Самодостаточный production-образ (без локальных bind mounts и watch-режима):
 

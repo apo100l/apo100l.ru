@@ -1,0 +1,29 @@
+name: apo100l-ru
+
+services:
+  web:
+    build: .
+    image: apo100l-web:${IMAGE_TAG:-latest}
+    init: true
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3000
+      SITE_URL: https://apo100l.ru
+      TRUST_PROXY: "1"
+    networks:
+      - edge
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: traefik_edge
+      traefik.http.routers.apo100l-ru.rule: Host(`apo100l.ru`)
+      traefik.http.routers.apo100l-ru.entrypoints: websecure
+      traefik.http.routers.apo100l-ru.tls: "true"
+      traefik.http.routers.apo100l-ru.tls.certresolver: letsencrypt
+      traefik.http.services.apo100l-ru.loadbalancer.server.port: "3000"
+
+networks:
+  edge:
+    name: traefik_edge
+    external: true
