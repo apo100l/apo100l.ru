@@ -22,6 +22,15 @@ services:
       traefik.http.routers.apo100l-ru.tls: "true"
       traefik.http.routers.apo100l-ru.tls.certresolver: letsencrypt
       traefik.http.services.apo100l-ru.loadbalancer.server.port: "3000"
+      traefik.http.routers.apo100l-ru-www.rule: Host(`www.apo100l.ru`)
+      traefik.http.routers.apo100l-ru-www.entrypoints: websecure
+      traefik.http.routers.apo100l-ru-www.tls: "true"
+      traefik.http.routers.apo100l-ru-www.tls.certresolver: letsencrypt
+      traefik.http.routers.apo100l-ru-www.service: apo100l-ru
+      traefik.http.routers.apo100l-ru-www.middlewares: apo100l-ru-canonical
+      traefik.http.middlewares.apo100l-ru-canonical.redirectregex.regex: '^https?://www[.]apo100l[.]ru(:[0-9]+)?/(.*)'
+      traefik.http.middlewares.apo100l-ru-canonical.redirectregex.replacement: 'https://apo100l.ru/$${2}'
+      traefik.http.middlewares.apo100l-ru-canonical.redirectregex.permanent: "true"
 
 networks:
   edge:
