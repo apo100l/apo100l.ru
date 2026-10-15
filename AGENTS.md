@@ -50,3 +50,8 @@ behavior changes and verify the production Docker image after Docker changes.
 Production uses the self-contained Docker image or `npm ci && npm start` behind
 HTTPS reverse proxy. PHP shared hosting is no longer supported. Do not deploy to
 SSH hosting unless requested. See README.md for production settings.
+
+GitHub Actions deploys pushes to `main` after tests using a restricted SSH key.
+`scripts/deploy.sh` accepts the tested SHA, serializes deployments with `flock`,
+builds a SHA-tagged image and restores the previous image/config if startup fails.
+Production checkout: `/home/apo100l/app/apo100l.ru`; Compose: `docker-compose.prod.yml`.
