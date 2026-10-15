@@ -80,7 +80,7 @@ React-компоненты используют `createElement`, поэтому 
 
 Новая версия требует Node.js либо Docker. Прежняя схема загрузки PHP-файлов
 на shared-хостинг больше не подходит; нужен Node.js-хостинг или VPS с reverse proxy.
-Сервер автоматически не обновляется после push.
+Изменения в `main` разворачиваются через GitHub Actions после успешных проверок.
 
 ### Стек на app.apo100l
 
@@ -91,7 +91,47 @@ React-компоненты используют `createElement`, поэтому 
 `185.221.155.18`; если есть AAAA-запись, она также должна вести на этот сервер.
 Порт Node.js наружу не публикуется; исходники и watch-режим не монтируются.
 
-Развёртывание и обновление после push:
+### Автоматическое развёртывание
+
+Workflow `.github/workflows/deploy.yml` запускает `npm ci` и `npm test` на Node.js
+24, затем по SSH передаёт проверенный commit SHA скрипту `scripts/deploy.sh`.
+Сервер получает `main`, собирает образ с тегом SHA и ждёт Docker healthcheck.
+После этого Actions проверяет обе языковые версии через публичный HTTPS.
+Workflow можно также запустить вручную через **Actions → Deploy production → Run workflow**
+для ветки `main`.
+
+Одновременные деплои исключены через Actions concurrency и серверный `flock`.
+Устаревший коммит пропускается, локальные изменения на сервере блокируют обновление.
+При неуспешном запуске контейнера скрипт восстанавливает предыдущий образ и
+Compose-конфигурацию; Git остаётся на новом коммите, а workflow завершается ошибкой.
+Ошибки сборки оставляют работающий контейнер без изменений.
+
+Настройки репозитория **Settings → Secrets and variables → Actions**:
+
+| Тип | Имя | Значение / назначение |
+| --- | --- | --- |
+| Variable | `DEPLOY_HOST` | `185.221.155.18` |
+| Variable | `DEPLOY_USER` | `apo100l` |
+| Secret | `DEPLOY_SSH_KEY` | Отдельный приватный Ed25519-ключ для Actions |
+| Secret | `DEPLOY_KNOWN_HOSTS` | Проверенный публичный SSH host key сервера |
+
+Публичный ключ Actions в `~/.ssh/authorized_keys` ограничен через `restrict` и
+forced command `/home/apo100l/.local/bin/deploy-apo100l-ru`. Эта обёртка передаёт
+`SSH_ORIGINAL_COMMAND` единственным аргументом в `scripts/deploy.sh`; скрипт
+принимает только полный SHA текущей ветки `main`. GitHub получает ключ только для
+этого деплоя. Для `git fetch` используется уже настроенный на сервере доступ к GitHub.
+Приватный ключ не хранится в репозитории.
+
+Ручной запуск того же сценария:
+
+```bash
+ssh app.apo100l
+cd /home/apo100l/app/apo100l.ru
+git fetch origin main
+bash scripts/deploy.sh "$(git rev-parse origin/main)"
+```
+
+Первичный запуск без Actions:
 
 ```bash
 ssh app.apo100l
