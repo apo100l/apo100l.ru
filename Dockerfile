@@ -1,16 +1,19 @@
-# Локальное окружение под TimeWeb: Apache + PHP 7.3.
-FROM php:7.3-apache
+FROM node:24-alpine
 
-# Модули, которые использует .htaccess (заголовки, кэш) и типовой роутинг.
-RUN a2enmod headers expires rewrite
+WORKDIR /app
+ENV NODE_ENV=production
+ENV HOST=0.0.0.0
+ENV PORT=3000
 
-# Web root проекта — public_html (как на хостинге).
-ENV APACHE_DOCUMENT_ROOT=/var/www/html/public_html
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force
 
-COPY docker/apache/vhost.conf /etc/apache2/sites-available/000-default.conf
+COPY --chown=node:node src ./src
+COPY --chown=node:node docs ./docs
+COPY --chown=node:node public_html ./public_html
 
-WORKDIR /var/www/html
-
-# Код монтируется томами из docker-compose для live-редактирования,
-# но COPY оставляет рабочий образ самодостаточным.
-COPY . /var/www/html
+USER node
+EXPOSE 3000
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+  CMD node -e "fetch('http://127.0.0.1:3000/en/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"
+CMD ["node", "src/server.js"]

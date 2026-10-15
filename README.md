@@ -1,77 +1,111 @@
 # apo100l.ru
 
-Лёгкая витрина резюме на чистом PHP, без фреймворков, сборки и зависимостей.
-Сайт берёт CV из `docs/` на нужном языке (RU/EN), конвертирует Markdown в HTML
-на лету и отдаёт аккуратную адаптивную страницу с печатью в PDF.
+Сайт резюме на **React + Node.js + Express с SSR**. На каждый запрос сервер
+читает Markdown из `docs/` и отдаёт полный HTML страницы с SEO-метаданными.
+Контент, ссылки и переключение языка работают без JavaScript в браузере.
+Единственный клиентский скрипт вызывает диалог печати. Сборка и PHP не нужны.
 
-**A lightweight, dependency-free PHP CV site.** It pulls the CV from `docs/` in
-the requested language (RU/EN), converts Markdown to HTML on the fly, and serves
-a clean, responsive, print-to-PDF page.
-
-## Возможности / Features
-
-- 🌐 ЧПУ по языку: `/` — русская версия, `/en/` — английская
-- 🧭 Автоопределение языка (cookie → `Accept-Language`) и 302-редирект на нужную версию; выбор сохраняется в cookie
-- 📝 Контент правится в Markdown — код трогать не нужно
-- ⬇️ Скачивание исходного `.md`: `?download=1`
-- 🖨️ Печать / экспорт в PDF (кнопка + print-стили)
-- 📦 Ноль зависимостей — деплой копированием файлов на любой PHP-хостинг
-- 🔒 Исходники CV лежат выше web root и не доступны напрямую по HTTP
-
-## Структура / Structure
-
-| Путь | Назначение |
-| --- | --- |
-| [`docs/`](docs/) | Исходники CV, по файлу на язык |
-| [`docs/Aleksandr_Apostol_CV_RU.md`](docs/Aleksandr_Apostol_CV_RU.md) | CV на русском |
-| [`docs/Aleksandr_Apostol_CV_EN.md`](docs/Aleksandr_Apostol_CV_EN.md) | CV на английском |
-| [`docs/Aleksandr_Apostol_CV_EN_React.md`](docs/Aleksandr_Apostol_CV_EN_React.md) | CV на английском, React-акцент (для зарубежных компаний; на сайте не публикуется) |
-| [`src/Markdown.php`](src/Markdown.php) | Конвертер Markdown → HTML (без зависимостей) |
-| [`public_html/`](public_html/) | Web root |
-| [`public_html/index.php`](public_html/index.php) | Front controller |
-| [`public_html/assets/style.css`](public_html/assets/style.css) | Стили, включая print/PDF |
-| [`public_html/.htaccess`](public_html/.htaccess) | Charset, заголовки безопасности, кэш |
-| [`Dockerfile`](Dockerfile) · [`docker-compose.yml`](docker-compose.yml) | Локальное окружение Apache + PHP 7.3 |
-| [`docker/apache/vhost.conf`](docker/apache/vhost.conf) | VirtualHost с корнем `public_html/` |
-| [`CLAUDE.md`](CLAUDE.md) | Заметки для Claude Code |
-
-## Локальный запуск / Local preview
-
-Docker (Apache + PHP 7.3, как на хостинге):
+## Локальный запуск
 
 ```bash
 docker compose up --build
 ```
 
-- http://localhost:8080/ — русская версия (или редирект на `/en/` по языку браузера)
-- http://localhost:8080/en/ — английская версия
-- `?lang=ru` / `?lang=en` — переключатель: ставит cookie и ведёт на канонический путь
+Открыть **http://localhost:3000/**; английская версия — http://localhost:3000/en/.
+Корень может перенаправить на английскую версию по cookie или языку браузера.
+`/?lang=ru` и `/?lang=en` явно переключают язык и сохраняют выбор на год.
 
-Без Docker (встроенный сервер PHP):
+Docker использует Node.js 24, запускает процесс от пользователя `node`, публикует
+порт только на localhost и проверяет работоспособность через HTTP.
+Изменения `src/` перезапускают сервер через `node --watch`; изменения CV и статики
+видны при следующем запросе (для закэшированных ресурсов обновите страницу без кэша).
+После изменения зависимостей пересоберите образ.
+
+Без Docker (Node.js 22+, рекомендуется 24):
 
 ```bash
-php -S localhost:8000 -t public_html
+npm ci
+npm run dev
 ```
 
-## Деплой / Deploy (TimeWeb)
+Проверки:
 
-1. Загрузить содержимое репозитория на хостинг (Git-деплой или FTP).
-2. Указать корнем сайта каталог `public_html/`.
-3. Каталоги `docs/` и `src/` должны лежать **рядом** с `public_html/`
-   (на уровень выше корня сайта) — `index.php` читает их через `../`.
-4. Версия PHP на TimeWeb — **7.3+**. Composer и сборка не нужны.
-5. Нужен включённый **mod_rewrite** (для ЧПУ `/` и `/en/`) — на TimeWeb он есть,
-   `.htaccess` в `public_html/` уже настроен.
+```bash
+npm test
+```
 
-> Локальный Docker воспроизводит стек TimeWeb (Apache + PHP 7.3), чтобы
-> поведение совпадало с продакшеном.
+## Возможности
 
-## Обновление CV / Updating the CV
+- `/` — RU, `/en/` — EN; `/en` перенаправляет на `/en/`.
+- Предпочтение языка: cookie → `Accept-Language` → RU. Если браузер сообщает
+  оба языка, сохраняется прежнее поведение: используется RU.
+- `?download=1` скачивает оригинальный Markdown выбранного языка.
+- Печать / PDF через кнопку и print-стили.
+- Макет для быстрого просмотра: краткое описание и связь на первом экране,
+  затем опыт по компаниям; контакты, навыки, языки и образование — в боковой
+  колонке. На телефоне блоки выстраиваются в одну колонку. Все разделы остаются
+  доступными без раскрывающихся панелей; факты читаются из исходного Markdown.
+- Системная типографика, клавиатурная навигация и поддержка увеличенного текста,
+  уменьшенной анимации, прозрачности и повышенного контраста.
+- Description и keywords берутся из разделов «Профиль» / «Ключевые навыки».
+- Canonical, hreflang, Open Graph, Twitter Card и JSON-LD Person формируются на сервере.
+- Markdown не разрешает встроенный HTML и небезопасные протоколы ссылок.
+- Статические файлы доступны только через `/assets/`, `/robots.txt`, `/sitemap.xml`.
+  Исходники приложения, `docs/`, зависимости и конфигурация по HTTP недоступны.
+- Неизвестные URL возвращают 404.
 
-Отредактировать соответствующий файл в [`docs/`](docs/) — изменения появятся сразу.
-Чтобы добавить язык: положить новый `docs/*.md` и добавить запись в `LANGUAGES`
-в [`public_html/index.php`](public_html/index.php).
+## Структура
 
-## Контакты / Contact
+| Путь | Назначение |
+| --- | --- |
+| `src/server.js` | Запуск HTTP-сервера и корректное завершение |
+| `src/app.js` | Express: маршруты, cookie, редиректы, заголовки, статика |
+| `src/content.js` | Markdown, переводы, SEO и JSON-LD |
+| `src/page.js` | React-компоненты документа и серверный рендеринг |
+| `docs/` | Исходники CV; публичны только RU и EN через скачивание |
+| `public_html/assets/` | CSS, шрифты, изображения и скрипт печати |
+| `public_html/sitemap.xml`, `public_html/robots.txt` | Индексация production-домена |
+| `test/` | Тесты HTTP, SSR, SEO и обработки Markdown |
 
-📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
+`Aleksandr_Apostol_CV_EN_React.md` и `Aleksandr_Apostol_CV_MASTER_RU.md` остаются
+справочными документами и не подключены к сайту. Для изменения CV правьте RU/EN
+Markdown; изменения кода не требуются. Для нового языка обновите `languages`,
+переводы в `src/content.js`, маршруты в `src/app.js` и sitemap.
+
+React-компоненты используют `createElement`, поэтому JSX-компилятор и сборка
+не нужны. `renderToStaticMarkup` вызывается на каждый запрос, HTML не генерируется
+заранее. При добавлении React-интерактивности понадобится клиентская сборка и hydration.
+
+## Production
+
+Новая версия требует Node.js либо Docker. Прежняя схема загрузки PHP-файлов
+на shared-хостинг больше не подходит; нужен Node.js-хостинг или VPS с reverse proxy.
+Текущий сервер автоматически не обновляется.
+
+Самодостаточный production-образ (без локальных bind mounts и watch-режима):
+
+```bash
+docker build -t apo100l-web .
+docker run -d --name apo100l-cv --init --restart unless-stopped \
+  -p 127.0.0.1:3000:3000 \
+  -e SITE_URL=https://apo100l.ru \
+  -e TRUST_PROXY=1 \
+  apo100l-web
+```
+
+Настройте HTTPS reverse proxy на `127.0.0.1:3000` с передачей `Host` и
+`X-Forwarded-Proto`. `TRUST_PROXY=1` включайте только за одним контролируемым
+прокси, который перезаписывает forwarded-заголовки и закрывает прямой доступ к Node.
+
+Переменные окружения:
+
+| Переменная | По умолчанию | Назначение |
+| --- | --- | --- |
+| `PORT` | `3000` | HTTP-порт Node.js |
+| `HOST` | `0.0.0.0` | Адрес прослушивания |
+| `SITE_URL` | Origin запроса | Публичный origin для canonical/OG/JSON-LD; задайте в production |
+| `TRUST_PROXY` | выключено | `1` — доверять одному reverse proxy |
+
+`robots.txt` и `sitemap.xml` сохраняют ссылки на `https://apo100l.ru`.
+При смене домена обновите их вместе с `SITE_URL`. Production-образ содержит копию
+CV: для обновления пересоберите его либо смонтируйте каталог `docs/` только для чтения.

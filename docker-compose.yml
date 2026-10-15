@@ -1,15 +1,18 @@
-# Локальный запуск, максимально близкий к TimeWeb: Apache + PHP 7.3.
-# Запуск:  docker compose up --build
-# Открыть: http://localhost:8080
+# Open http://localhost:3000 after: docker compose up --build
 services:
   web:
     build: .
     image: apo100l-web
+    init: true
     ports:
-      - "8080:80"
+      - "127.0.0.1:3000:3000"
+    environment:
+      NODE_ENV: development
+      HOST: 0.0.0.0
+      PORT: 3000
+    command: ["node", "--watch", "src/server.js"]
     volumes:
-      # Живое редактирование без пересборки образа.
-      - ./public_html:/var/www/html/public_html:cached
-      - ./src:/var/www/html/src:cached
-      - ./docs:/var/www/html/docs:cached
+      - ./public_html:/app/public_html:ro
+      - ./src:/app/src:ro
+      - ./docs:/app/docs:ro
     restart: unless-stopped
