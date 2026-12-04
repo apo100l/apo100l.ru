@@ -1,7 +1,7 @@
 # Aleksandr Apostol
 
-**Team Lead / Senior Full-Stack Developer**
-Frontend (React / Angular / Vue) · Backend (Node.js / PHP · Laravel) · DevOps & Observability
+**Frontend Tech Lead**
+React / TypeScript · Frontend Architecture · Cross-Team Technical Leadership
 
 📍 Saint Petersburg · Tbilisi · Remote
 📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
@@ -11,13 +11,16 @@ Frontend (React / Angular / Vue) · Backend (Node.js / PHP · Laravel) · DevOps
 
 ## Profile
 
-Senior Full-Stack Developer and Team Lead with **13+ years of commercial experience** (~10 years frontend, ~5 years backend). Lead cross-functional teams and own the full delivery process — estimations, sprint planning, code review, testing and release. Deep expertise in **React / TypeScript** — render optimization and performance profiling, server-state management (React Query), large-application architecture and design systems, SSR with Next.js, custom hooks and Suspense. Production experience with **Angular (up to v20)** and **Vue**, plus **Node.js** and **PHP / Laravel** on the backend. A distinct strength area is **DevOps and observability**: Docker, CI/CD, and monitoring setup (Prometheus, Grafana, ELK). Background across fintech, B2B, real-time systems, data visualization, medical and industrial domains. Actively integrate **AI-assisted development tools** (Claude Code, MCP servers, LLM-powered workflows) into day-to-day engineering to accelerate delivery and improve code quality.
+Frontend Tech Lead with **13+ years of commercial experience**, specializing in **React / TypeScript**. At CIAN, I provide technical leadership for **three SmartDeal frontend applications** and coordinate QA, iOS and Flutter contributors across teams on **one mobile application**. I write architecture decision records (ADRs), contribute to quarterly planning and hiring, hold 1:1s, retrospectives and demos, and give engineers feedback. I introduce process changes within my teams and across adjacent teams.
+
+Deep expertise in **React / TypeScript** — render optimization and performance profiling, server-state management (React Query), large-application architecture and design systems, SSR with Next.js, custom hooks and Suspense. Production experience with **Angular (up to v20)** and **Vue**, plus **Node.js** and **PHP / Laravel** on the backend. A distinct strength area is **DevOps and observability**: Docker, CI/CD, and monitoring setup (Prometheus, Grafana, ELK). Background across fintech, B2B, real-time systems, data visualization, medical and industrial domains. Actively integrate **AI-assisted development tools** (Claude Code, MCP servers, LLM-powered workflows) into day-to-day engineering to accelerate delivery and improve code quality.
 
 ---
 
 ## Core Strengths
 
-- **Team leadership & process ownership** — Scrum/Demo/Retro, task estimation, on-time delivery, mentoring, code-review culture
+- **Technical leadership** — frontend architecture, ADRs, code reviews, coordination across QA, iOS and Flutter
+- **Working with teams** — 1:1s, feedback, hiring, quarterly planning, retrospectives and demos, process changes within and across teams
 - **Full-stack delivery** — end-to-end features from database to UI
 - **React (deep)** — render optimization and profiling (memo/useMemo/useCallback, eliminating re-renders), server-state with React Query, SSR/Next.js, custom hooks and Suspense, architecture and design systems
 - **Other Frontend** — Angular (v7–v20) including legacy, Vue, complex SPAs with tens of screens and thousands of users
@@ -43,7 +46,7 @@ Senior Full-Stack Developer and Team Lead with **13+ years of commercial experie
 
 ## Key Skills
 
-`React.js` · `TypeScript` · `JavaScript` · `Redux` · `React Query` · `Next.js` · `Node.js` · `Team Leadership` · `Angular` · `Vue.js` · `PHP` · `Laravel` · `REST APIs` · `WebSockets` · `Git` · `Docker` · `CI/CD` · `Code Review` · `Scrum` · `Unit Testing` · `PostgreSQL` · `Full-Stack Development` · `Fintech`
+`React.js` · `TypeScript` · `JavaScript` · `Redux` · `React Query` · `Next.js` · `Frontend Architecture` · `Technical Leadership` · `ADR` · `Node.js` · `Angular` · `Vue.js` · `PHP` · `Laravel` · `REST APIs` · `WebSockets` · `Git` · `Docker` · `CI/CD` · `Code Review` · `Scrum` · `Unit Testing` · `PostgreSQL` · `Full-Stack Development` · `Fintech`
 
 ---
 
@@ -63,9 +66,13 @@ I bring LLM tooling into the real engineering process, not as experiments:
 ### Senior Frontend Developer — CIAN
 *Jan 2024 – Present · Moscow / Remote*
 
-- Developing and maintaining fintech frontend applications
-- React + TypeScript, Angular (v7–v20) including legacy
-- Scrum, code reviews, testing
+**Current scope:** technical leadership for three SmartDeal frontend applications and cross-team coordination of QA, iOS and Flutter contributors on one mobile application.
+
+- Write architecture decision records (ADRs) to document architectural decisions
+- Contribute to quarterly planning and run retrospectives and demos
+- Hold 1:1s, give engineers feedback and participate in hiring
+- Introduce process changes within my teams and across adjacent teams
+- Develop and maintain fintech applications with React / TypeScript and Angular (v7–v20), including legacy; conduct code reviews and contribute to testing
 - Products with tens of screens used by thousands of users
 - Configured alerting and defined business SLOs for monitoring (Prometheus / Grafana / ELK): tracking availability and key product metrics
 
