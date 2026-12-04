@@ -71,7 +71,7 @@ I bring LLM tooling into the real engineering process, not as experiments:
 - Write architecture decision records (ADRs) to document architectural decisions
 - Contribute to quarterly planning and run retrospectives and demos
 - Hold 1:1s, give engineers feedback and participate in hiring
-- Introduce process changes within my teams and across adjacent teams
+- Introduce process changes within my teams and across adjacent teams. Document decisions in a Decision Record Log (DRL) in Confluence, with a page per decision and a shared status overview
 - Develop and maintain fintech applications with React / TypeScript and Angular (v7–v20), including legacy; conduct code reviews and contribute to testing
 - Products with tens of screens used by thousands of users
 - Configured alerting and defined business SLOs for monitoring (Prometheus / Grafana / ELK): tracking availability and key product metrics
