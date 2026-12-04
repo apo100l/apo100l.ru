@@ -114,32 +114,23 @@ Develop an application security tool combining a **Python CLI**, scanners runnin
 ### Frontend Engineer — Dinav Oy
 *2020 – 2021 · Finland / Remote*
 
-- Designed and developed UI for radar and situational-awareness systems in React
-- Real-time streaming data visualization in React via WebSocket and WebGL
-- Event-driven architecture with RabbitMQ
-- Render performance optimization for high-frequency data streams; unit testing
+**Stack:** React, WebSocket, WebGL, RabbitMQ.
 
 ### Contract Projects (Freelance)
 *2019 – 2020 · Remote*
 
-A series of independent contracts for clients across different countries and domains:
-
-- **Dislang** *(Latvia)* — transport / maritime logs: React/Redux, TypeScript, native JavaScript, Git, Trello, Unit/E2E testing
-- **Medacom Technology** *(USA)* — trade-sector products: Angular 7/8, React, Next.js, TypeScript, Java/Spring, Tomcat, Git, Unix, CI
+- **Dislang (Latvia):** React / Redux, TypeScript.
+- **Medacom Technology (USA):** Angular, React, Next.js, TypeScript, Java / Spring.
 
 ### Software Web Developer — Lanit-Tercom
 *May 2016 – Nov 2019 · Saint Petersburg*
 
-- Projects: EMIAS / GPN / MDClone and others
-- Scrum/Demo/Retro, estimations, on-schedule delivery, code reviews, unit & E2E testing
-- **Stack:** Angular, React/Redux, TypeScript, native JavaScript, Java/Spring, Tomcat, Git/SVN, Unix, CI
+**Stack:** Angular, React / Redux, TypeScript, Java / Spring, CI.
 
 ### Software Web Developer — Electronic Components Ltd.
 *Jan 2012 – May 2016 · Saint Petersburg*
 
-- Built and maintained an e-commerce CRM system
-- Estimations, delivery scheduling, communication with analysts and designers
-- **Stack:** PHP 5.3–5.6, Laravel, SQL/MySQL/PostgreSQL, native JS, jQuery, Vue
+**Stack:** PHP, Laravel, MySQL, PostgreSQL, JavaScript, jQuery, Vue.
 
 ---
 
