@@ -167,12 +167,15 @@ for (const lang of ['ru', 'en']) {
       assert.ok(html.includes(`id="${section.id}"`));
       if (section.id !== 'experience') assert.ok(html.includes(section.html));
     }
-    assert.ok(html.indexOf('id="experience"') < html.indexOf('id="technologies"'));
+    assert.ok(html.indexOf('id="experience"') < html.indexOf('id="skills"'));
     assert.ok(html.includes('href="mailto:my@apo100l.ru"'));
     assert.ok(html.includes('href="tel:+79110249404"'));
     assert.ok(html.includes('href="tel:+995595004964"'));
-    assert.match(page.resume.summary, /13\+/);
+    assert.match(page.resume.summary, /14\+/);
     assert.ok(!page.resume.summary.includes('<hr'));
+    const profile = page.resume.sections.find(section => section.id === 'profile');
+    assert.equal(html.split(profile.html).length - 1, 1, 'profile appears only once');
+    assert.ok(html.includes('href="#skills"'));
     assert.equal((html.match(/<h1\b/g) || []).length, 1);
     assert.ok(!html.includes('Roboto-latin.woff2'));
   });
@@ -185,3 +188,12 @@ test('structured CV preserves unrecognized sections and does not split fenced he
   assert.equal(page.resume.sections[0].title, 'Custom section');
   assert.match(renderPage(page), /Not a section/);
 });
+
+for (const [lang, heading] of [['ru', 'Профиль'], ['en', 'Profile']]) {
+  test(`${lang}: profile introduction appears once and retains later paragraphs`, () => {
+    const source = `# Name\n\n## ${heading}\nProfile opening sentence. Another sentence.\n\nEarlier backend experience supports frontend work.`;
+    const html = renderPage(buildPage(source, lang, base));
+    assert.equal((html.match(/<p>Profile opening sentence\./g) || []).length, 1);
+    assert.equal((html.match(/<p>Earlier backend experience supports frontend work\.<\/p>/g) || []).length, 1);
+  });
+}

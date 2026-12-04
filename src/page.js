@@ -28,7 +28,7 @@ function Meta({ page }) {
     ...Object.entries(languages).map(([lang, info]) =>
       h('link', { key: lang, rel: 'alternate', hrefLang: lang, href: baseUrl + info.path })),
     h('link', { rel: 'alternate', hrefLang: 'x-default', href: baseUrl + '/' }),
-    h('link', { rel: 'stylesheet', href: `${page.basePath}/assets/style.css?v=hr-1` }),
+    h('link', { rel: 'stylesheet', href: `${page.basePath}/assets/style.css?v=hr-2` }),
     h('script', {
       type: 'application/ld+json',
       // Prevent a Markdown value from closing the JSON-LD script element.
@@ -41,7 +41,7 @@ function Meta({ page }) {
 function Header({ page }) {
   const { seo, lang, resume } = page;
   const links = [
-    ['experience', seo.experienceLink], ['technologies', seo.technologiesLink],
+    ['experience', seo.experienceLink], ['skills', seo.technologiesLink],
   ].filter(([id]) => resume.sections.some(section => section.id === id));
   return h('header', { className: 'topbar no-print' },
     h('div', { className: 'topbar__inner' },
@@ -63,12 +63,13 @@ function Header({ page }) {
   );
 }
 
-function Html({ html, className = 'prose' }) {
-  return h('div', { className, dangerouslySetInnerHTML: { __html: html } });
+function Html({ html, className = 'prose', id }) {
+  return h('div', { id, className, dangerouslySetInnerHTML: { __html: html } });
 }
 
 function Intro({ page }) {
   const { seo, resume } = page;
+  const profile = resume.sections.find(section => section.id === 'profile');
   return h('section', { className: 'intro', id: 'intro', 'aria-labelledby': 'name' },
     h('div', { className: 'intro__identity' },
       h('div', null,
@@ -79,7 +80,7 @@ function Intro({ page }) {
       h('img', { className: 'cv__avatar', src: `${page.basePath}/assets/img/avatar.png`, width: 397, height: 397, alt: page.title }),
     ),
     resume.specialty && h('p', { className: 'intro__specialty' }, resume.specialty),
-    h(Html, { html: resume.summary, className: 'intro__summary prose' }),
+    h(Html, { html: profile?.html || resume.summary, id: profile?.id, className: 'intro__summary prose' }),
     resume.location && h('p', { className: 'intro__location' },
       h('span', { 'aria-hidden': true }, '↗'), ' ', resume.location),
     h('div', { className: 'intro__actions no-print' },
@@ -135,7 +136,7 @@ export function Page({ page }) {
   const sections = page.resume.sections;
   const experience = sections.find(section => section.id === 'experience');
   const sidebarIds = ['skills', 'languages', 'education'];
-  const mainSections = sections.filter(section => section.id !== 'experience' && !sidebarIds.includes(section.id));
+  const mainSections = sections.filter(section => section.id !== 'experience' && section.id !== 'profile' && !sidebarIds.includes(section.id));
   return h('html', { lang: page.lang },
     h(Meta, { page }),
     h('body', null,
