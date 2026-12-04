@@ -20,6 +20,7 @@ I started in website and backend development before specializing in frontend eng
 ## Key Skills
 
 - **Frontend:** `React.js`, `TypeScript`, `JavaScript`, `Redux / Redux Toolkit`, `React Query`, `Next.js` (SSR/SSG), `Angular`, `Vue`, `WebGL`.
+- **Mobile development:** `React Native`, `CryptoPro DSS` integration.
 - **Backend & data:** `Node.js`, `PHP / Laravel`, `REST APIs`, `WebSocket`, `RabbitMQ`, `MySQL`, `PostgreSQL`, `MongoDB`, SQL optimization.
 - **Infrastructure:** `Docker`, `CI/CD`, `Git`, `Linux`, `Prometheus`, `Grafana`, `ELK`.
 - **Quality:** `Code Review`, `Unit Testing`, `E2E`, performance profiling.
@@ -42,11 +43,12 @@ Use AI tools for code audits, refactoring and documentation. Develop personal pr
 
 **Since February 2026:** technical leadership for three SmartDeal frontend applications and cross-team coordination of QA, iOS and Flutter contributors on one mobile application.
 
+- Led the mobile team through rewriting SmartDeal from React Native to Objective-C for iOS and Flutter for Android to improve integration with CryptoPro DSS
 - Authored an ADR for a multilingual public website, comparing an SSR microservice with static generation and proposing a solution without a server runtime based on security and maintenance requirements
-- Contribute to quarterly planning and hiring; hold 1:1s, retrospectives and demos, and give feedback using the SBI model (Situation–Behavior–Impact)
+- Contribute to quarterly planning and hiring; hold 1:1s, retrospectives and demos, and give feedback using the SBI model (Situation–Behavior–Impact). Led two performance review cycles, presenting and defending the team’s results
 - Established frontend/backend API contract agreement during backlog refinement through a Decision Record Log (DRL); in a pilot release, frontend development proceeded without being blocked by backend readiness
 - Partnered with QA to introduce Definition of Ready/Done (DoR/DoD) checkpoints for initiatives and releases, including design and task breakdown reviews. In the pilot, required changes were identified after design and before handoff to testing
-- Develop and maintain fintech applications with React / TypeScript and Angular (v7–v20): tens of screens, thousands of users, and legacy modules
+- Develop and maintain fintech applications with React / TypeScript and Angular (v7–v20), including legacy modules; products span tens of screens and serve thousands of users
 - Configure and maintain CI/CD; introduced mutation testing after adopting AI tools to assess automated test quality
 - Collect and analyze testing metrics and investigate blockers
 - Configured alerting and defined business SLOs for monitoring (Prometheus / Grafana / ELK): tracking availability and key product metrics
@@ -56,6 +58,7 @@ Use AI tools for code audits, refactoring and documentation. Develop personal pr
 
 - Led a frontend team building banking products and owned delivery: estimates, deadlines, Scrum, demos and retrospectives
 - Coordinated decisions with analysts and designers; conducted code reviews and contributed to unit and E2E testing
+- Personally developed the SmartDeal electronic-signature app in React Native for iOS and Android, working with cryptographic providers and CryptoPro DSS. App: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal)
 - Migrated frontend modules to React + TypeScript; long-term product development (3+ years)
 - Designed large-application architecture and a reusable component design system
 - React performance optimization: profiling, eliminating unnecessary re-renders, code splitting
