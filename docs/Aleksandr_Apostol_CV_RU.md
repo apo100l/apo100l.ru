@@ -1,7 +1,7 @@
 # Александр Апостол
 
-**Team Lead / Senior Full-Stack разработчик**
-Frontend (React / Angular / Vue) · Backend (Node.js / PHP · Laravel) · DevOps & Observability
+**Frontend Tech Lead**
+React / TypeScript · Frontend-архитектура · Межкомандное техническое лидерство
 
 📍 Санкт-Петербург · Тбилиси · удалённо
 📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
@@ -11,13 +11,16 @@ Frontend (React / Angular / Vue) · Backend (Node.js / PHP · Laravel) · DevOps
 
 ## Профиль
 
-Senior Full-Stack разработчик и Team Lead с **13+ годами коммерческого опыта** (~10 лет frontend, ~5 лет backend). Веду кросс-функциональные команды и отвечаю за весь процесс поставки — оценка задач, планирование спринтов, code review, тестирование и релиз. Глубокая экспертиза в **React / TypeScript** — оптимизация рендеринга и профилирование производительности, управление server-state (React Query), архитектура крупных приложений и дизайн-системы, SSR на Next.js, кастомные хуки и Suspense. Production-опыт с **Angular (до v20)** и **Vue**, а также **Node.js** и **PHP / Laravel** на бэкенде. Отдельная сильная зона — **DevOps и observability**: Docker, CI/CD и настройка мониторинга (Prometheus, Grafana, ELK). Опыт в fintech, B2B, real-time системах, визуализации данных, медицинской и промышленной сферах. Активно внедряю **AI-инструменты разработки** (Claude Code, MCP-серверы, LLM-воркфлоу) в ежедневную инженерную работу для ускорения поставки и повышения качества кода.
+Frontend Tech Lead с **13+ годами коммерческого опыта** и специализацией в **React / TypeScript**. В ЦИАНе технически веду **три frontend-приложения SmartDeal** и координирую работу QA, iOS- и Flutter-разработки над **одним мобильным приложением**. Пишу ADR, участвую в квартальном планировании и найме, провожу 1:1, ретроспективы и демо, даю обратную связь инженерам. Внедряю процессные изменения в своих и смежных командах.
+
+Глубокая экспертиза в **React / TypeScript** — оптимизация рендеринга и профилирование производительности, управление server-state (React Query), архитектура крупных приложений и дизайн-системы, SSR на Next.js, кастомные хуки и Suspense. Production-опыт с **Angular (до v20)** и **Vue**, а также **Node.js** и **PHP / Laravel** на бэкенде. Отдельная сильная зона — **DevOps и observability**: Docker, CI/CD и настройка мониторинга (Prometheus, Grafana, ELK). Опыт в fintech, B2B, real-time системах, визуализации данных, медицинской и промышленной сферах. Активно внедряю **AI-инструменты разработки** (Claude Code, MCP-серверы, LLM-воркфлоу) в ежедневную инженерную работу для ускорения поставки и повышения качества кода.
 
 ---
 
 ## Ключевые сильные стороны
 
-- **Лидерство и владение процессами** — Scrum/Demo/Retro, оценка задач, поставка в срок, менторинг, культура code review
+- **Техническое лидерство** — frontend-архитектура, ADR, code review, координация QA, iOS- и Flutter-разработки
+- **Работа с командами** — 1:1, обратная связь, найм, квартальное планирование, ретроспективы и демо, процессные изменения в своих и смежных командах
 - **Full-stack поставка** — фичи от базы данных до UI end-to-end
 - **React (глубоко)** — оптимизация рендеринга и профилирование (memo/useMemo/useCallback, борьба с ре-рендерами), server-state на React Query, SSR/Next.js, кастомные хуки и Suspense, архитектура и дизайн-системы
 - **Прочий Frontend** — Angular (7–20), включая legacy, Vue, сложные SPA с десятками экранов и тысячами пользователей
@@ -43,7 +46,7 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 
 ## Ключевые навыки
 
-`React` · `TypeScript` · `JavaScript` · `Redux` · `React Query` · `Next.js` · `Node.js` · `Team Lead` · `Angular` · `Vue` · `PHP` · `Laravel` · `REST API` · `WebSocket` · `Git` · `Docker` · `CI/CD` · `Code Review` · `Scrum` · `Unit Testing` · `PostgreSQL` · `Fullstack` · `Fintech`
+`React` · `TypeScript` · `JavaScript` · `Redux` · `React Query` · `Next.js` · `Frontend Architecture` · `Technical Leadership` · `ADR` · `Node.js` · `Angular` · `Vue` · `PHP` · `Laravel` · `REST API` · `WebSocket` · `Git` · `Docker` · `CI/CD` · `Code Review` · `Scrum` · `Unit Testing` · `PostgreSQL` · `Fullstack` · `Fintech`
 
 ---
 
@@ -65,9 +68,13 @@ Senior Full-Stack разработчик и Team Lead с **13+ годами ко
 ### Senior Frontend разработчик — CIAN
 *Янв 2024 – настоящее время · Москва / Remote*
 
-- Разработка и поддержка frontend-приложений в fintech-домене
-- React + TypeScript, поддержка Angular (7–20), включая legacy
-- Scrum, code review, тестирование
+**Текущая зона ответственности:** техническое лидерство по трём frontend-приложениям SmartDeal и межкомандная координация QA, iOS- и Flutter-разработки одного мобильного приложения.
+
+- Пишу ADR для фиксации архитектурных решений
+- Участвую в квартальном планировании, провожу ретроспективы и демо
+- Провожу 1:1, даю обратную связь инженерам и участвую в найме
+- Внедряю процессные изменения в своих и смежных командах
+- Разрабатываю и поддерживаю fintech-приложения на React / TypeScript и Angular (7–20), включая legacy; провожу code review, участвую в тестировании
 - Продукты с десятками экранов и тысячами пользователей
 - Настройка алертов и выстраивание бизнес-SLO для мониторинга (Prometheus / Grafana / ELK): контроль доступности и ключевых метрик продукта
 
