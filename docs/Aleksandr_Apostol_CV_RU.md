@@ -116,32 +116,23 @@ Frontend Tech Lead с **13+ годами коммерческого опыта**
 ### Frontend Engineer — Dinav Oy
 *2020 – 2021 · Финляндия / Remote*
 
-- Проектирование и разработка UI для радарных и ситуационных систем на React
-- Real-time визуализация потоковых данных в React через WebSocket и WebGL
-- Event-driven архитектура на RabbitMQ
-- Оптимизация производительности рендеринга под высокочастотные потоки данных; unit-тестирование
+**Стек:** React, WebSocket, WebGL, RabbitMQ.
 
 ### Contract-проекты (фриланс)
 *2019 – 2020 · Remote*
 
-Серия независимых контрактов для клиентов из разных стран и доменов:
-
-- **Dislang** *(Латвия)* — транспорт / морские журналы (maritime logs): React/Redux, TypeScript, native JavaScript, Git, Trello, Unit/E2E
-- **Medacom Technology** *(США)* — продукты в торговой сфере: Angular 7/8, React, Next.js, TypeScript, Java/Spring, Tomcat, Git, Unix, CI
+- **Dislang (Латвия):** React / Redux, TypeScript.
+- **Medacom Technology (США):** Angular, React, Next.js, TypeScript, Java / Spring.
 
 ### Software Web Developer — Lanit-Tercom
 *Май 2016 – Ноя 2019 · Санкт-Петербург*
 
-- Проекты: EMIAS / GPN / MDClone и другие
-- Scrum/Demo/Retro, оценки, поставка в срок, code review, unit- и E2E-тестирование
-- **Стек:** Angular, React/Redux, TypeScript, native JavaScript, Java/Spring, Tomcat, Git/SVN, Unix, CI
+**Стек:** Angular, React / Redux, TypeScript, Java / Spring, CI.
 
 ### Software Web Developer — Electronic Components Ltd.
 *Янв 2012 – Май 2016 · Санкт-Петербург*
 
-- Разработка и поддержка e-commerce CRM-системы
-- Оценки, планирование сроков, коммуникация с аналитиками и дизайнерами
-- **Стек:** PHP 5.3–5.6, Laravel, SQL/MySQL/PostgreSQL, native JS, jQuery, Vue
+**Стек:** PHP, Laravel, MySQL, PostgreSQL, JavaScript, jQuery, Vue.
 
 ---
 
