@@ -144,7 +144,7 @@ A series of independent contracts for clients across different countries and dom
 
 ## Independent Practice
 
-**IP Apostol Aleksandr Aleksandrovich** — web development & technical consulting
+**Self-employed Web Developer & Technical Consultant**
 Code audits, performance optimization, SEO/technical fixes, and AI-assisted engineering for business clients.
 
 ---
