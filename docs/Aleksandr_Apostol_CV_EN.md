@@ -11,7 +11,7 @@ React / TypeScript · Frontend Architecture · Cross-Team Technical Leadership
 
 ## Profile
 
-Frontend Tech Lead with **13+ years of commercial experience**, specializing in **React / TypeScript**. At CIAN, I provide technical leadership for **three SmartDeal frontend applications** and coordinate QA, iOS and Flutter contributors across teams on **one mobile application**. I write architecture decision records (ADRs), contribute to quarterly planning and hiring, hold 1:1s, retrospectives and demos, and give engineers feedback. I introduce process changes within my teams and across adjacent teams.
+Frontend Tech Lead with **13+ years of commercial experience**, specializing in **React / TypeScript**. Since February 2026, I have led **three SmartDeal frontend applications** at CIAN and coordinated QA, iOS and Flutter contributors across teams on **one mobile application**. I write architecture decision records (ADRs), contribute to quarterly planning and hiring, hold 1:1s, retrospectives and demos, and give engineers feedback. I introduce process changes within my teams and across adjacent teams.
 
 Deep expertise in **React / TypeScript** — render optimization and performance profiling, server-state management (React Query), large-application architecture and design systems, SSR with Next.js, custom hooks and Suspense. Production experience with **Angular (up to v20)** and **Vue**, plus **Node.js** and **PHP / Laravel** on the backend. A distinct strength area is **DevOps and observability**: Docker, CI/CD, and monitoring setup (Prometheus, Grafana, ELK). Background across fintech, B2B, real-time systems, data visualization, medical and industrial domains. Actively integrate **AI-assisted development tools** (Claude Code, MCP servers, LLM-powered workflows) into day-to-day engineering to accelerate delivery and improve code quality.
 
@@ -61,14 +61,35 @@ I bring LLM tooling into the real engineering process, not as experiments:
 
 ---
 
+## Personal Projects for AI Tooling
+
+### MCP servers for Jira and Confluence
+
+Develop and publish npm integrations that connect AI assistants to self-hosted Jira and Confluence using **TypeScript / Node.js**. These projects build on an open-source Jira MCP server, adding corporate SSO through a dedicated Chrome profile and adapting the integration for Confluence.
+
+- [@apo100l/mcp-jira-server](https://www.npmjs.com/package/@apo100l/mcp-jira-server): JQL search, issue retrieval and updates, assignees, status transitions and comments
+- [@apo100l/mcp-conf-server](https://www.npmjs.com/package/@apo100l/mcp-conf-server): CQL search, page retrieval and editing, comments and labels, with page-version checks on updates
+- PAT, cookie and browser SSO authentication; stdio transport for MCP clients
+
+### Vigil: application security audits with AI review
+
+Develop an application security tool combining a **Python CLI**, scanners running in **Docker** and a **Claude Code** workflow.
+
+- Prepare a Git repository copy with detected secrets removed, orchestrate code and dependency scanners, and consolidate duplicate findings
+- Review results through an LLM workflow with separate hypothesis-validation and PoC stages; replay HTTP scenarios in an isolated Docker environment
+- Produce SARIF and Markdown reports, with a GitHub Action for CI integration
+
+---
+
 ## Professional Experience
 
 ### Senior Frontend Developer — CIAN
 *Jan 2024 – Present · Moscow / Remote*
 
-**Current scope:** technical leadership for three SmartDeal frontend applications and cross-team coordination of QA, iOS and Flutter contributors on one mobile application.
+**Since February 2026:** technical leadership for three SmartDeal frontend applications and cross-team coordination of QA, iOS and Flutter contributors on one mobile application.
 
 - Write architecture decision records (ADRs) to document architectural decisions
+- Authored an ADR for a multilingual public website, comparing an SSR microservice with static generation and proposing a solution without a server runtime based on security and maintenance requirements
 - Contribute to quarterly planning and run retrospectives and demos
 - Hold 1:1s, give engineers feedback and participate in hiring
 - Introduce process changes within my teams and across adjacent teams. Document decisions in a Decision Record Log (DRL) in Confluence, with a page per decision and a shared status overview
