@@ -147,7 +147,9 @@ function buildResume(source, seo) {
   };
 }
 
-export function buildPage(source, lang, baseUrl) {
+export function buildPage(source, lang, baseUrl, { staticSite = false } = {}) {
+  baseUrl = baseUrl.replace(/\/+$/, '');
+  const basePath = staticSite ? new URL(baseUrl).pathname.replace(/\/+$/, '') : '';
   const seo = { ...translations[lang] };
   seo.description = plainText(section(source, seo.profile)) || seo.description;
   const skills = [...section(source, seo.skills).matchAll(/`([^`]+)`/g)]
@@ -166,7 +168,11 @@ export function buildPage(source, lang, baseUrl) {
     alumniOf: { '@type': 'CollegeOrUniversity', name: seo.alma },
   };
   return {
-    lang, seo, baseUrl, canonical, person,
+    lang, seo, baseUrl, canonical, person, basePath,
+    languageLinks: Object.fromEntries(Object.entries(languages).map(([code, info]) =>
+      [code, staticSite ? basePath + info.path : `?lang=${code}`])),
+    downloadUrl: staticSite ? `${basePath}/downloads/${languages[lang].file}` : `${languages[lang].path}?download=1`,
+    downloadFile: staticSite ? languages[lang].file : undefined,
     pageTitle: `${seo.name} — ${seo.jobTitle}`,
     title: source.match(/^#\s+(.+)$/m)?.[1].trim() || 'CV',
     body: renderMarkdown(source),
