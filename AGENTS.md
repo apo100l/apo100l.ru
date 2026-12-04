@@ -6,7 +6,8 @@ Guidance for Codex when working in this repository.
 
 `apo100l.ru` is a small React + Node.js SSR CV website. The PHP implementation was
 replaced at the user's request. Use Node.js 24 in Docker (Node.js >=22 locally).
-There is no client React bundle, JSX compiler, database, or build step.
+There is no client React bundle, JSX compiler, or database. SSR needs no build;
+`npm run build` exports a static GitHub Pages site to `dist/`.
 Dependencies are pinned in package.json and package-lock.json; use `npm ci`.
 
 ## Layout
@@ -16,6 +17,8 @@ Dependencies are pinned in package.json and package-lock.json; use `npm ci`.
 - `src/content.js`: language configuration, Markdown rendering, SEO and Person JSON-LD.
   It also extracts CV sections and jobs using Markdown token line maps.
 - `src/page.js`: React components using createElement and renderToStaticMarkup.
+- `scripts/build-pages.js`: static RU/EN export, public Markdown downloads, assets,
+  robots and sitemap. Only `dist/` is uploaded; never publish the repository root.
 - `docs/`: CV Markdown; only RU and EN are wired into the site. MASTER_RU and
   EN_React are reference documents and must not be exposed as static files.
 - `public_html/assets/`: existing CSS, fonts, images, tiny print script.
@@ -55,3 +58,12 @@ GitHub Actions deploys pushes to `main` after tests using a restricted SSH key.
 `scripts/deploy.sh` accepts the tested SHA, serializes deployments with `flock`,
 builds a SHA-tagged image and restores the previous image/config if startup fails.
 Production checkout: `/home/apo100l/app/apo100l.ru`; Compose: `docker-compose.prod.yml`.
+
+GitHub Pages is a second deployment, not a replacement for the VPS. Its separate
+`.github/workflows/pages.yml` tests/builds PRs and publishes `main` (or manual main
+runs). Configure Pages source as GitHub Actions. The build uses configure-pages'
+base_url, including a project subpath or custom domain. Static `/` is always RU;
+`/en/` is EN, language links are direct and downloads are public `.md` files.
+Cookie/language negotiation and query routes remain SSR-only. Keep resource URLs
+and SEO correct at both a domain root and `/apo100l.ru/`. Run `npm test` and
+`npm run build` after export changes. Keep the VPS workflow enabled until requested.

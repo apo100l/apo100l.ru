@@ -28,13 +28,13 @@ function Meta({ page }) {
     ...Object.entries(languages).map(([lang, info]) =>
       h('link', { key: lang, rel: 'alternate', hrefLang: lang, href: baseUrl + info.path })),
     h('link', { rel: 'alternate', hrefLang: 'x-default', href: baseUrl + '/' }),
-    h('link', { rel: 'stylesheet', href: '/assets/style.css?v=hr-1' }),
+    h('link', { rel: 'stylesheet', href: `${page.basePath}/assets/style.css?v=hr-1` }),
     h('script', {
       type: 'application/ld+json',
       // Prevent a Markdown value from closing the JSON-LD script element.
       dangerouslySetInnerHTML: { __html: JSON.stringify(person).replace(/</g, '\\u003c') },
     }),
-    h('script', { src: '/assets/print.js', defer: true }),
+    h('script', { src: `${page.basePath}/assets/print.js`, defer: true }),
   );
 }
 
@@ -54,7 +54,7 @@ function Header({ page }) {
         h('span', { className: 'lang', role: 'group', 'aria-label': seo.switch },
           ...Object.entries(languages).map(([code, info]) => h('a', {
             key: code, className: `lang__item${code === lang ? ' is-active' : ''}`,
-            href: `?lang=${code}`, 'aria-current': code === lang ? 'page' : undefined,
+            href: page.languageLinks[code], 'aria-current': code === lang ? 'page' : undefined,
             lang: code, hrefLang: code,
           }, info.label)),
         ),
@@ -76,7 +76,7 @@ function Intro({ page }) {
         h('h1', { id: 'name' }, page.title),
         h('p', { className: 'intro__role' }, resume.role),
       ),
-      h('img', { className: 'cv__avatar', src: '/assets/img/avatar.png', width: 397, height: 397, alt: page.title }),
+      h('img', { className: 'cv__avatar', src: `${page.basePath}/assets/img/avatar.png`, width: 397, height: 397, alt: page.title }),
     ),
     resume.specialty && h('p', { className: 'intro__specialty' }, resume.specialty),
     h(Html, { html: resume.summary, className: 'intro__summary prose' }),
@@ -159,7 +159,7 @@ export function Page({ page }) {
       ),
       h('footer', { className: 'footer no-print' },
         h('p', null, `© ${new Date().getFullYear()} ${page.title}`),
-        h('a', { href: `${languages[page.lang].path}?download=1` }, page.seo.download),
+        h('a', { href: page.downloadUrl, download: page.downloadFile }, page.seo.download),
       ),
     ),
   );
