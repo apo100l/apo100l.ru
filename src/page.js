@@ -2,6 +2,23 @@ import { createElement as h } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { languages } from './content.js';
 
+const GTM_ID = 'GTM-TV9262BF';
+// Loading gtm.js directly skips the standard snippet's gtm.js event, which
+// "All Pages" triggers rely on, so push it here alongside gtag('js').
+const GTM_INIT = `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`;
+
+const YM_ID = 114902407;
+const YM_INIT = `(function(m,e,t,r,i,k,a){
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=${YM_ID}', 'ym');
+ym(${YM_ID}, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});`;
+
 function Meta({ page }) {
   const { seo, pageTitle, canonical, baseUrl, ogImage, person } = page;
   const names = {
@@ -21,6 +38,9 @@ function Meta({ page }) {
   return h('head', null,
     h('meta', { charSet: 'utf-8' }),
     h('meta', { name: 'viewport', content: 'width=device-width, initial-scale=1' }),
+    h('script', { async: true, src: `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}` }),
+    h('script', { dangerouslySetInnerHTML: { __html: GTM_INIT } }),
+    h('script', { dangerouslySetInnerHTML: { __html: YM_INIT } }),
     h('title', null, pageTitle),
     ...Object.entries(names).map(([name, content]) => h('meta', { key: name, name, content })),
     ...Object.entries(properties).map(([property, content]) => h('meta', { key: property, property, content })),
@@ -140,6 +160,10 @@ export function Page({ page }) {
   return h('html', { lang: page.lang },
     h(Meta, { page }),
     h('body', null,
+      h('noscript', null, h('div', null, h('img', {
+        src: `https://mc.yandex.ru/watch/${YM_ID}`,
+        style: { position: 'absolute', left: '-9999px' }, alt: '',
+      }))),
       h('a', { className: 'skip-link', href: '#main' }, page.seo.skip),
       h(Header, { page }),
       h('main', { className: 'page', id: 'main', tabIndex: -1 },
