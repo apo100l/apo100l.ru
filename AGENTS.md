@@ -19,6 +19,8 @@ Dependencies are pinned in package.json and package-lock.json; use `npm ci`.
 - `src/page.js`: React components using createElement and renderToStaticMarkup.
 - `scripts/build-pages.js`: static RU/EN export, public Markdown downloads, assets,
   robots and sitemap. Only `dist/` is uploaded; never publish the repository root.
+- `scripts/build-og.js` (`npm run og`): renders `og-ru.png` / `og-en.png` with headless
+  Chrome. Keep banner text in sync with the CV headline and bump `?v=` in `ogImage`.
 - `docs/`: CV Markdown; only RU and EN are wired into the site. MASTER_RU and
   EN_React are reference documents and must not be exposed as static files.
 - `public_html/assets/`: existing CSS, fonts, images, tiny print script.
