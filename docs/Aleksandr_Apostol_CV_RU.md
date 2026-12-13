@@ -1,7 +1,7 @@
 # Александр Апостол
 
-**Frontend Tech Lead**
-React / TypeScript · Frontend-архитектура · Межкомандное техническое лидерство
+**Full-Stack Software Developer / Tech Lead**
+React / TypeScript · Node.js · PHP / Laravel · Архитектура и API · Техническое лидерство
 
 📍 Санкт-Петербург · Тбилиси · удалённо
 📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
@@ -11,17 +11,17 @@ React / TypeScript · Frontend-архитектура · Межкомандно�
 
 ## Профиль
 
-Frontend Tech Lead с **14+ годами коммерческого опыта**, специализация — **React / TypeScript**. С февраля 2026 года в ЦИАНе технически веду **три frontend-приложения SmartDeal** и координирую QA, iOS- и Flutter-разработку **одного мобильного приложения**.
+Full-stack разработчик и Tech Lead с **14+ годами коммерческого опыта**: frontend на **React / TypeScript**, backend на **Node.js и PHP / Laravel**, данные в **PostgreSQL, MySQL и MongoDB**. С февраля 2026 года в ЦИАНе технически веду **три frontend-приложения SmartDeal** и координирую QA, iOS- и Flutter-разработку **одного мобильного приложения**.
 
-Начинал с разработки сайтов и серверной части, затем перешёл во frontend. Опыт full-stack разработки помогает понимать возможности и ограничения backend, проектировать API и доводить фичи от базы данных до интерфейса.
+Начинал с серверной разработки: четыре года разрабатывал и поддерживал e-commerce CRM на PHP / Laravel с MySQL и PostgreSQL. Сегодня пишу на Node.js / TypeScript собственные инструменты, включая MCP-серверы для Jira и Confluence. Довожу фичи от схемы данных и API-контракта до интерфейса и продакшена: согласую контракты frontend и backend, настраиваю CI/CD и Docker, алерты и бизнес-SLO в Prometheus / Grafana / ELK.
 
 ---
 
 ## Ключевые навыки
 
 - **Frontend:** `React`, `TypeScript`, `JavaScript`, `Redux / Redux Toolkit`, `React Query`, `Next.js` (SSR/SSG), `Angular`, `Vue`, `WebGL`.
-- **Мобильная разработка:** `React Native`, интеграции с `КриптоПро DSS`.
 - **Backend и данные:** `Node.js`, `PHP / Laravel`, `REST API`, `WebSocket`, `RabbitMQ`, `MySQL`, `PostgreSQL`, `MongoDB`, оптимизация SQL.
+- **Мобильная разработка:** `React Native`, интеграции с `КриптоПро DSS`.
 - **Инфраструктура:** `Docker`, `CI/CD`, `Git`, `Linux`, `Prometheus`, `Grafana`, `ELK`.
 - **Качество:** `Code Review`, `Unit Testing`, `E2E`, профилирование производительности.
 
