@@ -1,7 +1,7 @@
 # Aleksandr Apostol
 
-**Frontend Tech Lead**
-React / TypeScript · Frontend Architecture · Cross-Team Technical Leadership
+**Full-Stack Software Developer / Tech Lead**
+React / TypeScript · Node.js · PHP / Laravel · Architecture & APIs · Technical Leadership
 
 📍 Saint Petersburg · Tbilisi · Remote
 📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
@@ -11,17 +11,17 @@ React / TypeScript · Frontend Architecture · Cross-Team Technical Leadership
 
 ## Profile
 
-Frontend Tech Lead with **14+ years of commercial experience**, specializing in **React / TypeScript**. Since February 2026, I have led **three SmartDeal frontend applications** at CIAN and coordinated QA, iOS and Flutter contributors across teams on **one mobile application**.
+Full-stack developer and Tech Lead with **14+ years of commercial experience**: frontend in **React / TypeScript**, backend in **Node.js and PHP / Laravel**, data in **PostgreSQL, MySQL and MongoDB**. Since February 2026, I have led **three SmartDeal frontend applications** at CIAN and coordinated QA, iOS and Flutter contributors across teams on **one mobile application**.
 
-I started in website and backend development before specializing in frontend engineering. This full-stack background helps me understand backend capabilities and constraints, design APIs, and deliver features from database to interface.
+I started in backend development: for four years I built and maintained an e-commerce CRM on PHP / Laravel with MySQL and PostgreSQL. Today I build my own tools in Node.js / TypeScript, including MCP servers for Jira and Confluence. I take features from data schema and API contract to interface and production: aligning frontend–backend contracts, setting up CI/CD and Docker, and configuring alerts and business SLOs in Prometheus / Grafana / ELK.
 
 ---
 
 ## Key Skills
 
 - **Frontend:** `React.js`, `TypeScript`, `JavaScript`, `Redux / Redux Toolkit`, `React Query`, `Next.js` (SSR/SSG), `Angular`, `Vue`, `WebGL`.
-- **Mobile development:** `React Native`, `CryptoPro DSS` integration.
 - **Backend & data:** `Node.js`, `PHP / Laravel`, `REST APIs`, `WebSocket`, `RabbitMQ`, `MySQL`, `PostgreSQL`, `MongoDB`, SQL optimization.
+- **Mobile development:** `React Native`, `CryptoPro DSS` integration.
 - **Infrastructure:** `Docker`, `CI/CD`, `Git`, `Linux`, `Prometheus`, `Grafana`, `ELK`.
 - **Quality:** `Code Review`, `Unit Testing`, `E2E`, performance profiling.
 

@@ -12,13 +12,13 @@ export const languages = {
 const translations = {
   ru: {
     name: 'Александр Апостол',
-    jobTitle: 'Frontend Tech Lead',
+    jobTitle: 'Full-Stack Software Developer / Tech Lead',
     locality: 'Санкт-Петербург',
     ogLocale: 'ru_RU',
     alma: 'Санкт-Петербургский политехнический университет Петра Великого',
     profile: 'Профиль', skills: 'Ключевые навыки',
-    description: 'Frontend Tech Lead с 14+ годами коммерческого опыта. React, TypeScript и frontend-архитектура.',
-    keywords: 'Александр Апостол, Frontend Tech Lead, React, TypeScript, резюме, CV',
+    description: 'Full-stack разработчик и Tech Lead с 14+ годами коммерческого опыта. React, TypeScript, Node.js, PHP / Laravel, архитектура и API.',
+    keywords: 'Александр Апостол, Full-Stack Software Developer, Tech Lead, React, TypeScript, Node.js, PHP, Laravel, резюме, CV',
     download: 'Скачать .md', print: 'Печать / PDF', switch: 'Язык',
     resume: 'Резюме', contact: 'Связаться', emailAction: 'Написать на почту',
     navigation: 'Разделы резюме', skip: 'Перейти к резюме',
@@ -28,13 +28,13 @@ const translations = {
   },
   en: {
     name: 'Aleksandr Apostol',
-    jobTitle: 'Frontend Tech Lead',
+    jobTitle: 'Full-Stack Software Developer / Tech Lead',
     locality: 'Saint Petersburg',
     ogLocale: 'en_US',
     alma: 'Peter the Great St. Petersburg Polytechnic University',
     profile: 'Profile', skills: 'Key Skills',
-    description: 'Frontend Tech Lead with 14+ years of commercial experience. React, TypeScript and frontend architecture.',
-    keywords: 'Aleksandr Apostol, Frontend Tech Lead, React, TypeScript, resume, CV',
+    description: 'Full-stack developer and Tech Lead with 14+ years of commercial experience. React, TypeScript, Node.js, PHP / Laravel, architecture and APIs.',
+    keywords: 'Aleksandr Apostol, Full-Stack Software Developer, Tech Lead, React, TypeScript, Node.js, PHP, Laravel, resume, CV',
     download: 'Download .md', print: 'Print / PDF', switch: 'Language',
     resume: 'Curriculum vitae', contact: 'Get in touch', emailAction: 'Send an email',
     navigation: 'Resume sections', skip: 'Skip to resume',
@@ -177,6 +177,6 @@ export function buildPage(source, lang, baseUrl, { staticSite = false } = {}) {
     title: source.match(/^#\s+(.+)$/m)?.[1].trim() || 'CV',
     body: renderMarkdown(source),
     resume: buildResume(source, seo),
-    ogImage: `${baseUrl}/assets/img/og-${lang}.png`,
+    ogImage: `${baseUrl}/assets/img/og-${lang}.png?v=2`,
   };
 }
