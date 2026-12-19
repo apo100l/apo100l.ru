@@ -174,6 +174,6 @@ export function buildPage(source, lang, baseUrl, { staticSite = false } = {}) {
     title: source.match(/^#\s+(.+)$/m)?.[1].trim() || 'CV',
     body: renderMarkdown(source),
     resume: buildResume(source, seo),
-    ogImage: `${baseUrl}/assets/img/og-${lang}.png?v=5`,
+    ogImage: `${baseUrl}/assets/img/og-${lang}.png?v=6`,
   };
 }
