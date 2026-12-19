@@ -12,7 +12,7 @@ React · TypeScript · Frontend Architecture · Testing & CI Quality · Observab
 
 Senior React engineer with **14+ years of commercial software development**, about 10 of them in frontend. I work hands-on in **React / TypeScript**: large-application architecture and design systems, render profiling and code splitting, server state with React Query, server-side rendering, real-time UIs on WebSocket and WebGL, and a React Native app shipped to the App Store and Google Play.
 
-Most recently I rebuilt automated testing for two production React SPAs at CIAN: audited the test suite, cut CI test time and memory, replaced assertion-free smoke tests with behavioral tests and introduced mutation testing with Stryker. I also lead the SmartDeal team at CIAN (5 people across frontend, mobile and QA) and set up production monitoring with Prometheus / Grafana / ELK.
+Most recently I rebuilt automated testing for two production React SPAs at CIAN: audited the test suite, sped up the CI test stage and reduced its configured memory limit, replaced assertion-free smoke tests with behavioral tests and introduced mutation testing with Stryker. I also lead the SmartDeal team at CIAN (5 people across frontend, mobile and QA) and set up production monitoring with Prometheus / Grafana / ELK.
 
 ---
 
@@ -22,7 +22,7 @@ Most recently I rebuilt automated testing for two production React SPAs at CIAN:
 - **Performance** — profiling, eliminating unnecessary re-renders, code splitting; real-time rendering of high-frequency data streams
 - **Server state** — React Query for caching and background refetching
 - **SSR** — built a React SSR frontend microservice for a public CIAN page in production
-- **Testing & CI quality** — Vitest, Playwright E2E, behavioral tests for sagas and critical flows, changed-lines coverage gates, mutation testing (Stryker), faster and cheaper CI test stages
+- **Testing & CI quality** — Vitest, Playwright E2E, behavioral tests for critical flows, changed-lines coverage checks, mutation testing (Stryker), faster CI test stages
 - **Production observability** — alerting and business SLOs in Prometheus / Grafana / ELK, a shared frontend logging contract across applications
 - **Mobile** — React Native app for electronic signatures with CryptoPro DSS integration
 - **Technical leadership** — ADRs, API contract agreement between frontend and backend, code review, team standards and AI-assisted workflows
@@ -32,7 +32,7 @@ Most recently I rebuilt automated testing for two production React SPAs at CIAN:
 ## Tech Stack
 
 **Core:** React, TypeScript, JavaScript, React SSR, React Query, Redux, Redux-Saga, React Native, WebSocket, WebGL
-**Testing:** Vitest, Playwright (E2E), unit and composition tests, Stryker (mutation testing), coverage gates in CI
+**Testing:** Vitest, Playwright (E2E), unit and composition tests, Stryker (mutation testing), changed-lines coverage checks in CI
 **Observability & CI:** Prometheus, Grafana, ELK, CI/CD, Jenkins, Git, Docker
 **Also worked with:** Angular (v7–v20), Next.js (2019–2020), Node.js, Java / Spring, PHP / Laravel, RabbitMQ, PostgreSQL, MySQL
 **AI tooling:** Claude Code, MCP servers, AI skills for team workflows, reviewing generated code
@@ -49,19 +49,16 @@ SmartDeal moved to CIAN and I continued working on it. Since February 2026 I als
 **Automated frontend testing (2026)**
 
 - Audited the tests of two React SPAs: 68% of test files were smoke tests with no assertions, line coverage was inflated by import side effects, and CI time went into building the import graph rather than running tests
-- Split Vitest into a fast (non-isolated) and an isolated project and tuned Jenkins agent resources — in an experiment, run time per shard dropped by 59% (61 → 25 s) and the memory limit went from 6 to 3 GB; moved full coverage and mutation testing to a separate post-release master build
-- Rewrote smoke tests for critical scenarios as behavioral tests (smoke-only files 79 → 34, none left in critical scenarios); covered signing, e-signature issuance, state-fee and authorization sagas with 113 tests (previously 2 test files for 322 saga files); wrote 187 first-wave tests for the admin app. The tests surfaced defects in critical scenarios
-- Introduced incremental mutation testing with Stryker for 11 critical modules: baseline mutation score 35.8%, incremental runs of 3–7 minutes instead of 29; tests for surviving mutants raised the score for INN / SNILS / OGRN validation from 66.7% to 88.6%
-- Added a 70% changed-lines coverage check in both SPAs, a lint rule banning tests without assertions, the team's first frontend Definition of Done, a review checklist and an AI skill for writing unit tests; verified results with QA and handed the standard over to the team
+- Restructured the CI test stage: split Vitest into a fast (non-isolated) and an isolated project and tuned the Jenkins agent — in an experiment with isolation disabled, run time per shard dropped by 59% (61 → 25 s), and the memory limit was reduced from 6 to 3 GB. Added a changed-lines coverage check (70% threshold) and a lint rule banning tests without assertions; moved full coverage and mutation testing to a post-release master build
+- Covered critical signing, e-signature issuance, state-fee and authorization flows with behavioral tests instead of smoke renders (smoke-only files 79 → 34); the new checks surfaced defects. Introduced mutation testing with Stryker (full run 29 minutes, incremental check of changes 3–7 minutes) and raised the INN / SNILS / OGRN validation mutation score from 66.7% to 88.6%. Wrote the team's first frontend Definition of Done, review checklist and an AI skill for unit tests; verified results with QA and handed the standard over to the team
 
 **Product engineering and leadership**
 
 - Build fintech applications in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users, 2–3 releases a month; automated formal document generation with a Node.js pipeline
 - Led a frontend developer and a QA engineer, working with a product owner, and built a React SSR frontend microservice for CIAN's [electronic deal registration page](https://www.cian.ru/registraciya-sdelki); wrote 15 Playwright E2E tests running in CI and set up SLI/SLO and alerts in ELK
 - Configured alerting and business SLOs in Prometheus / Grafana / ELK and rolled out a single frontend logging contract across several applications; worked with SRE on on-call rotations and automated postmortems
-- Wrote and defended an ADR for a multilingual public website (SSR microservice vs static generation); the chosen option without a server runtime was implemented and the site is live
 - Led the rewrite of the SmartDeal mobile app from React Native (the first version I built myself) to native iOS and Flutter to improve CryptoPro DSS integration; the app has been fully rewritten and released
-- Introduced frontend/backend API contract agreement through a Decision Record Log and Definition of Ready/Done checkpoints with QA; after pilots they became the team standard
+- Wrote and defended an ADR for a multilingual public website (SSR microservice vs static generation); the chosen option without a server runtime was implemented. Introduced API contract agreement through a Decision Record Log and Definition of Ready/Done checkpoints with QA; after pilots they became the team standard
 
 ### Frontend Developer → Team Lead Frontend — SmartDeal.pro
 *2021 – Jan 2024 · Moscow / Remote · team lead since 2022*
