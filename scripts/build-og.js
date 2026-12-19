@@ -16,7 +16,7 @@ const banners = {
   ru: {
     name: 'Александр Апостол',
     role: 'Full-Stack Software Developer / Tech Lead',
-    meta: '14+ лет коммерческого опыта · Fintech',
+    meta: '14+ лет коммерческого опыта · Fintech · English B2',
     tags: ['React', 'TypeScript', 'Next.js', 'React Query', 'Node.js', 'PHP / Laravel',
       'PostgreSQL', 'MySQL', 'MongoDB', 'REST API', 'WebSocket', 'Docker', 'CI/CD',
       'Prometheus / Grafana', 'Архитектура и API', 'Техническое лидерство'],
@@ -25,7 +25,7 @@ const banners = {
   en: {
     name: 'Aleksandr Apostol',
     role: 'Full-Stack Software Developer / Tech Lead',
-    meta: '14+ years of commercial experience · Fintech',
+    meta: '14+ years of commercial experience · Fintech · English B2',
     tags: ['React', 'TypeScript', 'Next.js', 'React Query', 'Node.js', 'PHP / Laravel',
       'PostgreSQL', 'MySQL', 'MongoDB', 'REST APIs', 'WebSocket', 'Docker', 'CI/CD',
       'Prometheus / Grafana', 'Architecture & APIs', 'Technical Leadership'],

@@ -40,7 +40,7 @@ for (const siteUrl of ['https://apo100l.github.io/apo100l.ru/', 'https://apo100l
         const person = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
         assert.equal(person.url, base + '/');
         assert.equal(person.image, base + '/assets/img/avatar.png');
-        assert.ok(html.includes(`content="${base}/assets/img/og-${lang}.png?v=2"`));
+        assert.ok(html.includes(`content="${base}/assets/img/og-${lang}.png?v=3"`));
         assert.ok(html.includes(`hrefLang="${lang}" href="${base}${info.path}"`));
       }
       assert.ok((await readFile(path.join(outputDir, 'robots.txt'), 'utf8')).includes(`${base}/sitemap.xml`));
