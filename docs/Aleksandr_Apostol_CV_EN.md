@@ -24,6 +24,7 @@ I have worked on SmartDeal since 2021: I joined as its only frontend developer a
 The SmartDeal product moved to CIAN and I continued working on it. **Since February 2026:** team lead and line manager of 5 people (2 frontend developers, iOS, Flutter, QA); technical direction for three frontend applications and a mobile app; working with SRE and platform teams.
 
 - Build fintech applications for SmartDeal in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users, 2–3 releases a month across web and mobile. Automated the generation of formal documents with a Node.js pipeline
+- Led a frontend developer and a QA engineer, working with a product owner, and built a React SSR frontend microservice for CIAN's [electronic deal registration page](https://www.cian.ru/registraciya-sdelki); wrote 15 Playwright E2E tests running in CI and set up SLI/SLO and alerts in ELK
 - Led the rewrite of the SmartDeal mobile app from React Native (the first version I built myself) to Objective-C on iOS and Flutter on Android to improve CryptoPro DSS integration. The app has been fully rewritten and released: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal)
 - Wrote and defended an ADR for a multilingual public website, comparing an SSR microservice with static generation. The chosen option without a server runtime was implemented and the site is live
 - Made delivery and quality measurable: introduced frontend/backend API contract agreement through a Decision Record Log and, together with QA, Definition of Ready/Done checkpoints. After pilots I ran a team demo; the practices became the team standard and delivery is now measured against these stages
@@ -74,8 +75,8 @@ The SmartDeal product moved to CIAN and I continued working on it. **Since Febru
 
 ## Key Skills
 
-- **Frontend:** `React.js`, `TypeScript`, `JavaScript`, `React Query`, `Redux`, `Angular` (v7–v20), `React Native`, `Next.js`, `WebSocket`, `WebGL`.
-- **Architecture & quality:** large-SPA architecture, design systems, performance profiling, `ADR`, `Code Review`, `Vitest`, `Unit / E2E`, mutation testing (`Stryker`).
+- **Frontend:** `React.js`, `TypeScript`, `JavaScript`, `React Query`, `Redux`, `Angular` (v7–v20), `React Native`, `Next.js`, `SSR`, `WebSocket`, `WebGL`.
+- **Architecture & quality:** large-SPA architecture, design systems, performance profiling, `ADR`, `Code Review`, `Vitest`, `Playwright`, `Unit / E2E`, mutation testing (`Stryker`).
 - **Leadership & delivery:** line management, 1:1s and SBI feedback, performance reviews, hiring, quarterly planning, `DoR / DoD`, Decision Record Log, cross-team coordination.
 - **Observability & infrastructure:** `Prometheus`, `Grafana`, `ELK`, SLOs and alerting, on-call and postmortems, `CI/CD`, `Jenkins`, `Git`, `Docker`.
 - **Backend:** `Node.js`, `Java / Spring`, `PHP / Laravel`, `REST APIs`, `RabbitMQ`, `PostgreSQL`, `MySQL`.
