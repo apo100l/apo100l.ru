@@ -105,7 +105,7 @@ Engineer's Degree — Computers, Complexes, Systems and Networks
 ## Languages
 
 - **Russian** — Native
-- **English** — spoken A2, written B1
+- **English** — B2
 
 ---
 

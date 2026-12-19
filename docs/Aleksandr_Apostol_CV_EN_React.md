@@ -113,7 +113,7 @@ Engineer's Degree — Computers, Complexes, Systems and Networks
 ## Languages
 
 - **Russian** — Native
-- **English** — A2/B1
+- **English** — B2
 
 ---
 
