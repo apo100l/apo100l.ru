@@ -18,8 +18,8 @@ Most recently I rebuilt automated testing for two production React SPAs at CIAN:
 
 ## Core Strengths
 
-- **React architecture** — designed a large React application and a reusable component design system; migrated frontend modules to React + TypeScript
-- **Performance** — profiling, eliminating unnecessary re-renders, code splitting; real-time rendering of high-frequency data streams
+- **React architecture** — designed a large React application and a component design system shared by two SmartDeal projects; migrated frontend modules to React + TypeScript
+- **Performance** — improved Core Web Vitals and memory usage through profiling, eliminating unnecessary re-renders and code splitting; real-time rendering of high-frequency data streams
 - **Server state** — React Query for caching and background refetching
 - **SSR** — built a React SSR frontend microservice for a public CIAN page in production
 - **Testing & CI quality** — Vitest, Playwright E2E, behavioral tests for critical flows, changed-lines coverage checks, mutation testing (Stryker), faster CI test stages
@@ -44,27 +44,27 @@ Most recently I rebuilt automated testing for two production React SPAs at CIAN:
 ### Senior Frontend Developer — CIAN
 *Jan 2024 – Present · Moscow / Remote*
 
-SmartDeal moved to CIAN and I continued working on it. Since February 2026 I also lead the team: line manager of 5 people (2 frontend developers, iOS, Flutter, QA), technical direction for three frontend applications and a mobile app.
+SmartDeal moved to CIAN and I continued working on it. Official title: Senior Frontend Developer. Since January 2024 I have been the frontend tech lead for SmartDeal; since February 2026 I am also team lead and line manager of 5 people (2 frontend developers, iOS, Flutter, QA), with technical direction for three frontend applications and a mobile app.
 
 **Automated frontend testing (2026)**
 
 - Audited the tests of two React SPAs: 68% of test files were smoke tests with no assertions, line coverage was inflated by import side effects, and CI time went into building the import graph rather than running tests
-- Restructured the CI test stage: split Vitest into a fast (non-isolated) and an isolated project and tuned the Jenkins agent — in an experiment with isolation disabled, run time per shard dropped by 59% (61 → 25 s), and the memory limit was reduced from 6 to 3 GB. Added a changed-lines coverage check (70% threshold) and a lint rule banning tests without assertions; moved full coverage and mutation testing to a post-release master build
+- Moved the CI test stage to a fast non-isolated suite and an isolated suite for tests with shared state: measured run time per shard dropped from 61 to 25 s, and the test stage memory limit was reduced from 6 to 3 GB. Added a changed-lines coverage check (70% threshold) and a lint rule banning tests without assertions; moved full coverage and mutation testing to a post-release master build
 - Covered critical signing, e-signature issuance, state-fee and authorization flows with behavioral tests instead of smoke renders (smoke-only files 79 → 34); the new checks surfaced defects. Introduced mutation testing with Stryker (full run 29 minutes, incremental check of changes 3–7 minutes) and raised the INN / SNILS / OGRN validation mutation score from 66.7% to 88.6%. Wrote the team's first frontend Definition of Done, review checklist and an AI skill for unit tests; verified results with QA and handed the standard over to the team
 
 **Product engineering and leadership**
 
-- Build fintech applications in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users, 2–3 releases a month; automated formal document generation with a Node.js pipeline
+- Build fintech applications in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users, 2–3 releases a month; automated formal document generation with a Node.js pipeline, reducing manual work for support and accounting
 - Led a frontend developer and a QA engineer, working with a product owner, and built a React SSR frontend microservice for CIAN's [electronic deal registration page](https://www.cian.ru/registraciya-sdelki); wrote 15 Playwright E2E tests running in CI and set up SLI/SLO and alerts in ELK
-- Configured alerting and business SLOs in Prometheus / Grafana / ELK and rolled out a single frontend logging contract across several applications; worked with SRE on on-call rotations and automated postmortems
-- Led the rewrite of the SmartDeal mobile app from React Native (the first version I built myself) to native iOS and Flutter to improve CryptoPro DSS integration; the app has been fully rewritten and released
+- Configured alerting and business SLOs in Prometheus / Grafana / ELK and rolled out a single frontend logging contract across several applications: incidents and defects are more often detected before customers report them; worked with SRE on on-call rotations and automated postmortems
+- Led the full rewrite of the SmartDeal mobile app from React Native (the first version I built myself) to native iOS and Flutter; the native version works more reliably with the CryptoPro DSS SDK and is released
 - Wrote and defended an ADR for a multilingual public website (SSR microservice vs static generation); the chosen option without a server runtime was implemented. Introduced API contract agreement through a Decision Record Log and Definition of Ready/Done checkpoints with QA; after pilots they became the team standard
 
 ### Frontend Developer → Team Lead Frontend — SmartDeal.pro
 *2021 – Jan 2024 · Moscow / Remote · team lead since 2022*
 
-- Designed the architecture of a large React application and a reusable component design system; migrated frontend modules to React + TypeScript
-- Optimized React performance: profiling, eliminating unnecessary re-renders, code splitting
+- Designed the architecture of a large React application and a component design system shared by two SmartDeal projects, which simplified their maintenance; migrated frontend modules to React + TypeScript
+- Improved Core Web Vitals and reduced memory usage (profiling, eliminating unnecessary re-renders, code splitting); after that, customer reports of browser freezes stopped
 - Set up server-state management with React Query: caching and background refetching
 - Personally built the SmartDeal electronic-signature app in React Native for iOS and Android with CryptoPro DSS integration: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal)
 - Joined a ~15-person product team as its only frontend developer; became team lead in 2022 when frontend grew to 3 people
@@ -103,7 +103,7 @@ SmartDeal moved to CIAN and I continued working on it. Since February 2026 I als
 
 ## Independent Practice
 
-**Self-employed Web Developer & Technical Consultant** — code audits, performance optimization and AI-assisted engineering for business clients.
+**Self-employed Web Developer & Technical Consultant** (not currently active) — code audits, performance optimization and AI-assisted engineering for business clients.
 
 ---
 
@@ -120,6 +120,3 @@ Engineer's Degree — Computers, Complexes, Systems and Networks
 - **Russian** — Native
 - **English** — B2
 
----
-
-*References available upon request.*

@@ -10,9 +10,9 @@ React / TypeScript · Frontend Architecture · Quality & Testing · Fintech · T
 
 ## Profile
 
-Frontend engineer and team lead with **14+ years of commercial software development**: about 10 years in frontend (**React / TypeScript**, Angular), preceded by backend work in PHP / Laravel (2012–2016) and later Java / Spring (2019–2020) and Node.js automation. I lead the **SmartDeal team at CIAN** — 5 people across frontend, iOS, Flutter and QA — and own the technical direction of three frontend applications and a mobile app.
+Senior Frontend Engineer and Frontend Tech Lead: **14+ years of commercial software development**, about 10 of them in frontend with **React / TypeScript**.
 
-I have worked on SmartDeal since 2021: I joined as its only frontend developer and became team lead in 2022. I designed the React application architecture and design system, personally built the React Native e-signature app, and later led its full rewrite to native iOS and Flutter. In 2026 I built out automated frontend testing: an audit, faster CI, behavioral and mutation tests, and a team-wide standard.
+I have been developing SmartDeal since 2021: I joined as its only frontend developer and became team lead in 2022. At CIAN I lead a team of 5 (frontend, iOS, Flutter, QA) and own the technical direction of three frontend applications and a mobile app. I combine leadership with hands-on development, focusing on architecture, automated testing and application reliability.
 
 ---
 
@@ -21,27 +21,34 @@ I have worked on SmartDeal since 2021: I joined as its only frontend developer a
 ### Senior Frontend Developer — CIAN
 *Jan 2024 – Present · Moscow / Remote*
 
-The SmartDeal product moved to CIAN and I continued working on it. **Since February 2026:** team lead and line manager of 5 people (2 frontend developers, iOS, Flutter, QA); technical direction for three frontend applications and a mobile app; working with SRE and platform teams.
+The SmartDeal product moved to CIAN and I continued working on it. Official title: Senior Frontend Developer. Since January 2024 — frontend tech lead for SmartDeal; **since February 2026** — team lead and line manager of 5 people (2 frontend developers, iOS, Flutter, QA), technical direction for three frontend applications and a mobile app, working with SRE and platform teams.
 
-- Build fintech applications for SmartDeal in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users, 2–3 releases a month across web and mobile. Automated the generation of formal documents with a Node.js pipeline. Configured alerting and business SLOs in Prometheus / Grafana / ELK and rolled out a single frontend logging contract across several applications within security and network-connectivity constraints. Worked with SRE and platform teams to introduce on-call rotations and automate postmortems
-- Led a frontend developer and a QA engineer, working with a product owner, and built a React SSR frontend microservice for CIAN's [electronic deal registration page](https://www.cian.ru/registraciya-sdelki); wrote 15 Playwright E2E tests running in CI and set up SLI/SLO and alerts in ELK
-- Led the rewrite of the SmartDeal mobile app from React Native (the first version I built myself) to Objective-C on iOS and Flutter on Android to improve CryptoPro DSS integration. The app has been fully rewritten and released: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal)
-- Wrote and defended an ADR for a multilingual public website (SSR microservice vs static generation); the chosen option without a server runtime was implemented and the site is live. Introduced frontend/backend API contract agreement through a Decision Record Log and, together with QA, Definition of Ready/Done checkpoints; after pilots and a team demo they became the team standard, and delivery is measured against these stages
-- Run 1:1s, retrospectives and demos, and give feedback using the SBI model (Situation–Behavior–Impact); led two performance review cycles and take part in hiring and quarterly planning. Distributed ownership areas and shared technical context to reduce the bus factor
+**Development and products**
 
-**Automated frontend testing for SmartDeal (2026)**
+- Build fintech applications for SmartDeal in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users, 2–3 releases a month across web and mobile; automated formal document generation with a Node.js pipeline, reducing manual work for support and accounting
+- Launched CIAN's [electronic deal registration page](https://www.cian.ru/registraciya-sdelki) on cian.ru — a React SSR frontend microservice: led the team (a frontend developer and a QA engineer, working with a product owner) and developed it myself; wrote 15 Playwright E2E tests running in CI and set up SLI/SLO and alerts in ELK
+- Led the full rewrite of the SmartDeal mobile app from React Native to Objective-C (iOS) and Flutter (Android); the native version works more reliably with the CryptoPro DSS SDK. The app is released: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal). I built the first React Native version myself
 
-- Audited the tests of two SPAs: 68% of test files were smoke tests with no assertions, line coverage was inflated by import side effects, and CI time went into building the import graph rather than running tests
-- Restructured the CI test stage: split Vitest into a fast (non-isolated) and an isolated project and tuned the Jenkins agent — in an experiment with isolation disabled, run time per shard dropped by 59% (61 → 25 s), and the memory limit was reduced from 6 to 3 GB. Added a changed-lines coverage check (70% threshold) and a lint rule banning tests without assertions; moved full coverage and mutation testing to a post-release master build
-- Covered critical signing, e-signature issuance, state-fee and authorization flows with behavioral tests instead of smoke renders (smoke-only files 79 → 34); the new checks surfaced defects. Introduced mutation testing with Stryker: a full run takes 29 minutes, an incremental check of changes 3–7 minutes; tests for surviving mutants raised the mutation score for INN / SNILS / OGRN validation from 66.7% to 88.6%. Wrote the team's first frontend Definition of Done, a review checklist and an AI skill for unit tests, verified the results with QA and handed the standard over to the team
+**Quality and reliability**
+
+- Configured alerting and business SLOs in Prometheus / Grafana / ELK and rolled out a single frontend logging contract across several applications within security and network-connectivity constraints: incidents and defects are more often detected before customers report them. Worked with SRE and platform teams to introduce on-call rotations and automate postmortems
+- Introduced automated frontend testing (2026). An audit of two SPAs showed that 68% of test files were smoke tests with no assertions; replaced them in critical flows (signing, e-signature issuance, state fee, authorization) with behavioral tests — smoke-only files went from 79 to 34, and the new checks surfaced defects. Added tests based on mutation testing (Stryker): the mutation score of the INN / SNILS / OGRN validators rose from 66.7% to 88.6%
+- Moved the CI test stage to a fast non-isolated suite and an isolated suite for tests with shared state: measured run time per shard dropped from 61 to 25 s; the test stage memory limit was reduced from 6 to 3 GB
+- Introduced a team testing standard: a changed-lines coverage check (70% threshold), a lint rule banning tests without assertions, the first frontend Definition of Done, a review checklist and an AI skill for unit tests; verified the results with QA and handed the standard over to the team
+
+**Technical decisions and leadership**
+
+- Wrote and defended an ADR for a multilingual public website: the chosen option without a server runtime (instead of an SSR microservice) was implemented and the site is live
+- Introduced frontend/backend API contract agreement through a Decision Record Log and, together with QA, Definition of Ready/Done checkpoints: after pilots they became the team standard, and delivery is measured against these stages
+- Run 1:1s, retrospectives and demos and give regular feedback; led two performance review cycles, take part in hiring and quarterly planning; distributed ownership areas to reduce the bus factor
 
 ### Frontend Developer → Team Lead Frontend — SmartDeal.pro
 *2021 – Jan 2024 · Moscow / Remote · team lead since 2022*
 
 - Joined a product team of ~15 as its only frontend developer; in 2022, when frontend grew to 3 people, became team lead: estimates and deadlines, Scrum ceremonies, code review, aligning decisions with analysts and designers
-- Designed the architecture of a large React application and a reusable component design system; migrated frontend modules to React + TypeScript
+- Designed the architecture of a large React application and a component design system shared by two SmartDeal projects, which simplified their maintenance; migrated frontend modules to React + TypeScript
 - Personally built the SmartDeal electronic-signature mobile app in React Native for iOS and Android, integrating cryptographic providers and CryptoPro DSS
-- Optimized React application performance: profiling, eliminating unnecessary re-renders, code splitting
+- Improved Core Web Vitals and reduced memory usage of the React application (profiling, eliminating unnecessary re-renders, code splitting); after that, customer reports of browser freezes stopped
 - Set up server-state management with React Query: caching and background data refetching
 
 ### Frontend Engineer — Dinav Oy
@@ -82,14 +89,14 @@ The SmartDeal product moved to CIAN and I continued working on it. **Since Febru
 
 ## Personal Projects
 
-- **MCP servers for Jira and Confluence** — TypeScript / Node.js npm packages connecting AI assistants to corporate services; extended an open-source Jira MCP server with browser-based SSO and a Confluence adaptation. [Jira MCP](https://www.npmjs.com/package/@apo100l/mcp-jira-server) · [Confluence MCP](https://www.npmjs.com/package/@apo100l/mcp-conf-server)
-- **Vigil** — local-first application security scanner: a Python CLI works on a clone whose git history has secrets replaced with placeholders (the original repository is untouched), runs OSS scanners in Docker and produces SARIF / Markdown reports, running in CI without an LLM; a separate Claude Code workflow validates findings and documents reproducible exploitation steps. [GitHub](https://github.com/apo100l/vigil)
+- **MCP servers for Jira and Confluence** — give AI assistants access to tasks and documentation in corporate Jira and Confluence; TypeScript / Node.js npm packages with browser-based SSO (built on an extended open-source Jira MCP server). [Jira MCP](https://www.npmjs.com/package/@apo100l/mcp-jira-server) · [Confluence MCP](https://www.npmjs.com/package/@apo100l/mcp-conf-server)
+- **Vigil** — local-first application security scanner: runs a suite of OSS scanners in Docker and validates findings with Claude Code; analyzes a copy of the repository whose history has secrets replaced with placeholders. SARIF / Markdown reports, runs in CI. [GitHub](https://github.com/apo100l/vigil)
 
 ---
 
 ## Independent Practice
 
-**Self-employed Web Developer & Technical Consultant**
+**Self-employed Web Developer & Technical Consultant** (not currently active)
 Code audits, performance optimization, SEO and technical fixes, and AI-assisted engineering for business clients.
 
 ---
@@ -107,6 +114,3 @@ Engineer's Degree — Computers, Complexes, Systems and Networks
 - **Russian** — Native
 - **English** — B2
 
----
-
-*References available upon request.*
