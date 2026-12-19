@@ -20,7 +20,6 @@ const banners = {
     tags: ['React', 'TypeScript', 'Next.js', 'React Query', 'Node.js', 'PHP / Laravel',
       'PostgreSQL', 'MySQL', 'MongoDB', 'REST API', 'WebSocket', 'Docker', 'CI/CD',
       'Prometheus / Grafana', 'Архитектура и API', 'Техническое лидерство'],
-    location: 'Санкт-Петербург · Тбилиси · удалённо',
   },
   en: {
     name: 'Aleksandr Apostol',
@@ -29,7 +28,6 @@ const banners = {
     tags: ['React', 'TypeScript', 'Next.js', 'React Query', 'Node.js', 'PHP / Laravel',
       'PostgreSQL', 'MySQL', 'MongoDB', 'REST APIs', 'WebSocket', 'Docker', 'CI/CD',
       'Prometheus / Grafana', 'Architecture & APIs', 'Technical Leadership'],
-    location: 'Saint Petersburg · Tbilisi · Remote',
   },
 };
 
@@ -53,13 +51,12 @@ h1{margin:0;font-size:62px;font-weight:700;letter-spacing:-.5px;line-height:1.1}
 .m{margin:14px 0 0;font-size:21px;font-weight:500;color:#3b4a66}
 .t{margin:20px 0 0;font-size:20.5px;font-weight:700;line-height:1.62}
 .t span{white-space:nowrap}
-.l{margin:22px 0 0;font-size:20px;color:#3b4a66}
-.k{margin:12px 0 0;font-size:19px;color:#3b4a66}
+.k{margin:22px 0 0;font-size:19px;color:#3b4a66}
 .k b{color:#1565c0;margin-left:22px}
 .s{position:absolute;right:56px;bottom:36px;font-size:21px;font-weight:700;color:#1565c0}
 </style></head><body><div class="av"></div><div class="c">
 <h1>${escape(banner.name)}</h1><p class="r">${escape(banner.role)}</p><p class="m">${escape(banner.meta)}</p>
-<p class="t">${tags}</p><p class="l">📍 ${escape(banner.location)}</p>
+<p class="t">${tags}</p>
 <p class="k">✉ my@apo100l.ru <b>TG</b> @apo100l_a</p></div><div class="s">apo100l.ru</div></body></html>`;
 }
 

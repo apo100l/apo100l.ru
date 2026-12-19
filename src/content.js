@@ -13,7 +13,6 @@ const translations = {
   ru: {
     name: 'Александр Апостол',
     jobTitle: 'Full-Stack Software Developer / Tech Lead',
-    locality: 'Санкт-Петербург',
     ogLocale: 'ru_RU',
     alma: 'Санкт-Петербургский политехнический университет Петра Великого',
     profile: 'Профиль', skills: 'Ключевые навыки',
@@ -29,7 +28,6 @@ const translations = {
   en: {
     name: 'Aleksandr Apostol',
     jobTitle: 'Full-Stack Software Developer / Tech Lead',
-    locality: 'Saint Petersburg',
     ogLocale: 'en_US',
     alma: 'Peter the Great St. Petersburg Polytechnic University',
     profile: 'Profile', skills: 'Key Skills',
@@ -162,7 +160,6 @@ export function buildPage(source, lang, baseUrl, { staticSite = false } = {}) {
     url: baseUrl + '/', image: baseUrl + '/assets/img/avatar.png',
     email: 'mailto:my@apo100l.ru',
     telephone: ['+7 911 024 94 04', '+995 595 004 964'],
-    address: { '@type': 'PostalAddress', addressLocality: seo.locality },
     sameAs: ['https://t.me/apo100l_a', 'https://www.linkedin.com/in/aleksandr-apostol-011837131/'],
     knowsAbout: skills.length ? skills : ['React', 'TypeScript', 'Node.js', 'PHP', 'Docker'],
     alumniOf: { '@type': 'CollegeOrUniversity', name: seo.alma },
@@ -177,6 +174,6 @@ export function buildPage(source, lang, baseUrl, { staticSite = false } = {}) {
     title: source.match(/^#\s+(.+)$/m)?.[1].trim() || 'CV',
     body: renderMarkdown(source),
     resume: buildResume(source, seo),
-    ogImage: `${baseUrl}/assets/img/og-${lang}.png?v=3`,
+    ogImage: `${baseUrl}/assets/img/og-${lang}.png?v=4`,
   };
 }

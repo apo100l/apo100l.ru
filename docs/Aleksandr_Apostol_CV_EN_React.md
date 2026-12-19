@@ -3,7 +3,6 @@
 **Senior React Engineer**
 React · TypeScript · Next.js · Observability — with full-stack (Node.js / PHP) and team-lead background
 
-📍 Saint Petersburg · Tbilisi · Remote
 📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
 📞 +7 911 024 94 04 · +995 595 004 964
 
