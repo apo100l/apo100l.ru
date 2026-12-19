@@ -12,12 +12,12 @@ export const languages = {
 const translations = {
   ru: {
     name: 'Александр Апостол',
-    jobTitle: 'Full-Stack Software Developer / Tech Lead',
+    jobTitle: 'Senior Frontend Engineer / Frontend Tech Lead',
     ogLocale: 'ru_RU',
     alma: 'Санкт-Петербургский политехнический университет Петра Великого',
     profile: 'Профиль', skills: 'Ключевые навыки',
-    description: 'Full-stack разработчик и Tech Lead с 14+ годами коммерческого опыта. React, TypeScript, Node.js, PHP / Laravel, архитектура и API.',
-    keywords: 'Александр Апостол, Full-Stack Software Developer, Tech Lead, React, TypeScript, Node.js, PHP, Laravel, резюме, CV',
+    description: 'Frontend-разработчик и тимлид с 14+ годами коммерческой разработки. React, TypeScript, архитектура frontend-приложений, качество и тестирование, техническое лидерство.',
+    keywords: 'Александр Апостол, Senior Frontend Engineer, Frontend Tech Lead, React, TypeScript, тестирование, тимлид, резюме, CV',
     download: 'Скачать .md', print: 'Печать / PDF', switch: 'Язык',
     resume: 'Резюме', contact: 'Связаться', emailAction: 'Написать на почту',
     navigation: 'Разделы резюме', skip: 'Перейти к резюме',
@@ -27,12 +27,12 @@ const translations = {
   },
   en: {
     name: 'Aleksandr Apostol',
-    jobTitle: 'Full-Stack Software Developer / Tech Lead',
+    jobTitle: 'Senior Frontend Engineer / Frontend Tech Lead',
     ogLocale: 'en_US',
     alma: 'Peter the Great St. Petersburg Polytechnic University',
     profile: 'Profile', skills: 'Key Skills',
-    description: 'Full-stack developer and Tech Lead with 14+ years of commercial experience. React, TypeScript, Node.js, PHP / Laravel, architecture and APIs.',
-    keywords: 'Aleksandr Apostol, Full-Stack Software Developer, Tech Lead, React, TypeScript, Node.js, PHP, Laravel, resume, CV',
+    description: 'Frontend engineer and team lead with 14+ years of commercial software development. React, TypeScript, frontend architecture, quality and testing, technical leadership.',
+    keywords: 'Aleksandr Apostol, Senior Frontend Engineer, Frontend Tech Lead, React, TypeScript, testing, team lead, resume, CV',
     download: 'Download .md', print: 'Print / PDF', switch: 'Language',
     resume: 'Curriculum vitae', contact: 'Get in touch', emailAction: 'Send an email',
     navigation: 'Resume sections', skip: 'Skip to resume',
@@ -174,6 +174,6 @@ export function buildPage(source, lang, baseUrl, { staticSite = false } = {}) {
     title: source.match(/^#\s+(.+)$/m)?.[1].trim() || 'CV',
     body: renderMarkdown(source),
     resume: buildResume(source, seo),
-    ogImage: `${baseUrl}/assets/img/og-${lang}.png?v=4`,
+    ogImage: `${baseUrl}/assets/img/og-${lang}.png?v=5`,
   };
 }

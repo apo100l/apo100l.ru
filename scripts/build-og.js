@@ -15,19 +15,19 @@ const asset = (file) => pathToFileURL(path.join(assets, file)).href;
 const banners = {
   ru: {
     name: 'Александр Апостол',
-    role: 'Full-Stack Software Developer / Tech Lead',
-    meta: '14+ лет коммерческого опыта · Fintech · English B2',
-    tags: ['React', 'TypeScript', 'Next.js', 'React Query', 'Node.js', 'PHP / Laravel',
-      'PostgreSQL', 'MySQL', 'MongoDB', 'REST API', 'WebSocket', 'Docker', 'CI/CD',
-      'Prometheus / Grafana', 'Архитектура и API', 'Техническое лидерство'],
+    role: 'Senior Frontend Engineer / Frontend Tech Lead',
+    meta: '14+ лет коммерческой разработки · Fintech · English B2',
+    tags: ['React', 'TypeScript', 'React Query', 'Redux', 'Angular', 'React Native',
+      'WebSocket / WebGL', 'Vitest', 'Stryker', 'CI/CD', 'Prometheus / Grafana', 'Node.js',
+      'Архитектура frontend', 'Качество и тестирование', 'Техническое лидерство'],
   },
   en: {
     name: 'Aleksandr Apostol',
-    role: 'Full-Stack Software Developer / Tech Lead',
-    meta: '14+ years of commercial experience · Fintech · English B2',
-    tags: ['React', 'TypeScript', 'Next.js', 'React Query', 'Node.js', 'PHP / Laravel',
-      'PostgreSQL', 'MySQL', 'MongoDB', 'REST APIs', 'WebSocket', 'Docker', 'CI/CD',
-      'Prometheus / Grafana', 'Architecture & APIs', 'Technical Leadership'],
+    role: 'Senior Frontend Engineer / Frontend Tech Lead',
+    meta: '14+ years of commercial development · Fintech · English B2',
+    tags: ['React', 'TypeScript', 'React Query', 'Redux', 'Angular', 'React Native',
+      'WebSocket / WebGL', 'Vitest', 'Stryker', 'CI/CD', 'Prometheus / Grafana', 'Node.js',
+      'Frontend Architecture', 'Quality & Testing', 'Technical Leadership'],
   },
 };
 
