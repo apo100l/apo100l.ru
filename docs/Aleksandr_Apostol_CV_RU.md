@@ -24,6 +24,7 @@ Frontend-разработчик и тимлид с **14+ годами комме
 Продукт SmartDeal перешёл в ЦИАН, продолжаю работу над ним. **С февраля 2026:** тимлид, линейный руководитель 5 человек (2 frontend-разработчика, iOS, Flutter, QA); техническое направление трёх frontend-приложений и мобильного приложения; взаимодействие с SRE и платформенными командами.
 
 - Разрабатываю fintech-приложения SmartDeal на React / TypeScript и Angular (7–20): десятки экранов, тысячи пользователей, 2–3 релиза в месяц в web и mobile. Автоматизировал генерацию формальных документов через Node.js-пайплайн
+- Руководил командой (frontend-разработчик и QA, вместе с product owner) и сам разрабатывал frontend-микросервис страницы [электронной регистрации сделок](https://www.cian.ru/registraciya-sdelki) на React SSR для платформы ЦИАН; написал 15 E2E-тестов на Playwright с запуском в CI, настроил SLI/SLO и алерты в ELK
 - Руководил переписыванием мобильного приложения SmartDeal с React Native (первую версию разработал сам) на Objective-C для iOS и Flutter для Android, чтобы улучшить интеграцию с КриптоПро DSS. Приложение полностью переписано и опубликовано: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal)
 - Подготовил и защитил ADR по архитектуре многоязычного публичного сайта: сравнил SSR-микросервис и статическую генерацию. Выбранный вариант без серверного runtime реализован, сайт опубликован
 - Выстроил измеримость поставки и качества: ввёл согласование API-контрактов frontend и backend через Decision Record Log и вместе с QA — контрольные точки DoR/DoD. После пилотов провёл демо для команды, практики закреплены как стандарт, поставку измеряем по этим этапам
@@ -74,8 +75,8 @@ Frontend-разработчик и тимлид с **14+ годами комме
 
 ## Ключевые навыки
 
-- **Frontend:** `React`, `TypeScript`, `JavaScript`, `React Query`, `Redux`, `Angular` (7–20), `React Native`, `Next.js`, `WebSocket`, `WebGL`.
-- **Архитектура и качество:** архитектура крупных SPA, дизайн-системы, профилирование производительности, `ADR`, `Code Review`, `Vitest`, `Unit / E2E`, мутационное тестирование (`Stryker`).
+- **Frontend:** `React`, `TypeScript`, `JavaScript`, `React Query`, `Redux`, `Angular` (7–20), `React Native`, `Next.js`, `SSR`, `WebSocket`, `WebGL`.
+- **Архитектура и качество:** архитектура крупных SPA, дизайн-системы, профилирование производительности, `ADR`, `Code Review`, `Vitest`, `Playwright`, `Unit / E2E`, мутационное тестирование (`Stryker`).
 - **Лидерство и delivery:** линейное руководство, 1:1 и SBI, performance review, найм, квартальное планирование, `DoR / DoD`, Decision Record Log, межкомандная координация.
 - **Observability и инфраструктура:** `Prometheus`, `Grafana`, `ELK`, SLO и алерты, дежурства и постмортемы, `CI/CD`, `Jenkins`, `Git`, `Docker`.
 - **Backend:** `Node.js`, `Java / Spring`, `PHP / Laravel`, `REST API`, `RabbitMQ`, `PostgreSQL`, `MySQL`.
