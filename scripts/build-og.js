@@ -17,17 +17,17 @@ const banners = {
     name: 'Александр Апостол',
     role: 'Senior Frontend Engineer / Frontend Tech Lead',
     meta: '14+ лет коммерческой разработки · Fintech · English B2',
-    tags: ['React', 'TypeScript', 'React Query', 'Redux', 'Angular', 'React Native',
-      'WebSocket / WebGL', 'Vitest', 'Stryker', 'CI/CD', 'Prometheus / Grafana', 'Node.js',
-      'Архитектура frontend', 'Качество и тестирование', 'Техническое лидерство'],
+    tags: ['React / SSR', 'TypeScript', 'React Query', 'Angular', 'React Native',
+      'WebSocket / WebGL', 'Vitest / Playwright', 'Stryker', 'Prometheus / Grafana', 'Node.js',
+      'Архитектура frontend', 'Техническое лидерство'],
   },
   en: {
     name: 'Aleksandr Apostol',
     role: 'Senior Frontend Engineer / Frontend Tech Lead',
     meta: '14+ years of commercial development · Fintech · English B2',
-    tags: ['React', 'TypeScript', 'React Query', 'Redux', 'Angular', 'React Native',
-      'WebSocket / WebGL', 'Vitest', 'Stryker', 'CI/CD', 'Prometheus / Grafana', 'Node.js',
-      'Frontend Architecture', 'Quality & Testing', 'Technical Leadership'],
+    tags: ['React / SSR', 'TypeScript', 'React Query', 'Angular', 'React Native',
+      'WebSocket / WebGL', 'Vitest / Playwright', 'Stryker', 'Prometheus / Grafana', 'Node.js',
+      'Frontend Architecture', 'Technical Leadership'],
   },
 };
 
