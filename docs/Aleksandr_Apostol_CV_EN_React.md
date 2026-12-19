@@ -1,7 +1,7 @@
 # Aleksandr Apostol
 
 **Senior React Engineer**
-React · TypeScript · Next.js · Observability — with full-stack (Node.js / PHP) and team-lead background
+React · TypeScript · Frontend Architecture · Testing & CI Quality · Observability — with team-lead experience
 
 📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
 📞 +7 911 024 94 04 · +995 595 004 964
@@ -10,36 +10,31 @@ React · TypeScript · Next.js · Observability — with full-stack (Node.js / P
 
 ## Profile
 
-Senior React engineer with **13+ years of commercial web development**, specializing in **React / TypeScript** at depth: render optimization and performance profiling, server-state management with React Query, large-application architecture and reusable design systems, SSR with Next.js, custom hooks and Suspense, and real-time UIs (WebSocket / WebGL). Comfortable owning production frontend performance end-to-end — including **observability** (Prometheus, Grafana, ELK), alerting and business SLOs. Broad supporting range across **Node.js**, **PHP / Laravel**, CI/CD and Docker, plus experience leading frontend teams. Strong fintech and real-time systems background.
+Senior React engineer with **14+ years of commercial software development**, about 10 of them in frontend. I work hands-on in **React / TypeScript**: large-application architecture and design systems, render profiling and code splitting, server state with React Query, real-time UIs on WebSocket and WebGL, and a React Native app shipped to the App Store and Google Play.
+
+Most recently I rebuilt automated testing for two production React SPAs at CIAN: audited the test suite, cut CI test time and memory, replaced assertion-free smoke tests with behavioral tests and introduced mutation testing with Stryker. I also lead the SmartDeal team at CIAN (5 people across frontend, mobile and QA) and set up production monitoring with Prometheus / Grafana / ELK.
 
 ---
 
 ## Core Strengths
 
-- **React (deep specialization)** — render optimization & profiling (memo/useMemo/useCallback, eliminating re-renders, code splitting), server-state with React Query, SSR with Next.js, custom hooks & Suspense, large-app architecture and reusable design systems
-- **Production performance & observability** — frontend performance ownership, monitoring and alerting with Prometheus / Grafana / ELK, business SLO definition
-- **Real-time UIs** — high-frequency streaming data visualization in React via WebSocket and WebGL
-- **Supporting full-stack range** — Node.js, PHP / Laravel, REST APIs, PostgreSQL, event-driven architecture (RabbitMQ); Angular (v7–v20) and Vue when needed
-- **Team leadership** — led frontend teams, code-review culture, estimations, Scrum, mentoring
-- **AI-fluent engineering** — LLM tooling in real workflows; able to review and validate AI-generated code, not just accept it (code audits, refactoring, MCP integrations)
+- **React architecture** — designed a large React application and a reusable component design system; migrated frontend modules to React + TypeScript
+- **Performance** — profiling, eliminating unnecessary re-renders, code splitting; real-time rendering of high-frequency data streams
+- **Server state** — React Query for caching and background refetching
+- **Testing & CI quality** — Vitest, behavioral tests for sagas and critical flows, changed-lines coverage gates, mutation testing (Stryker), faster and cheaper CI test stages
+- **Production observability** — alerting and business SLOs in Prometheus / Grafana / ELK, a shared frontend logging contract across applications
+- **Mobile** — React Native app for electronic signatures with CryptoPro DSS integration
+- **Technical leadership** — ADRs, API contract agreement between frontend and backend, code review, team standards and AI-assisted workflows
 
 ---
 
 ## Tech Stack
 
-**Core (React):** React 16–19, TypeScript, Next.js (SSR/SSG), Redux / Redux Toolkit, React Query (TanStack Query), custom hooks, Suspense, Vite, Tailwind CSS, shadcn/ui, Framer Motion, WebGL
-**Observability:** Prometheus, Grafana, Elasticsearch, Kibana (ELK) — setup, dashboards, alerting, metrics & log analysis
-**Backend:** Node.js, PHP 5.x–8.x, Laravel, REST APIs, WebSockets, RabbitMQ
-**Databases:** PostgreSQL, MySQL, MongoDB · SQL optimization
-**DevOps:** Docker, CI/CD (build, deploy, pipelines), Git, Unix/Linux administration
-**Also worked with:** Angular 7–20, Vue, Java/Spring, Symfony/Yii (legacy), Jira, Trello
-**AI Tooling:** Claude Code, MCP servers (chrome-devtools-mcp, Context7), LLM-assisted development & code audits
-
----
-
-## Key Skills
-
-`React.js` · `TypeScript` · `Next.js` · `Redux` · `React Query` · `JavaScript` · `WebSockets` · `WebGL` · `Observability` · `Prometheus` · `Grafana` · `Node.js` · `PostgreSQL` · `CI/CD` · `Docker` · `Git` · `REST APIs` · `Performance Optimization` · `Fintech` · `Team Leadership`
+**Core:** React, TypeScript, JavaScript, React Query, Redux, Redux-Saga, React Native, WebSocket, WebGL
+**Testing:** Vitest, unit and composition tests, E2E, Stryker (mutation testing), coverage gates in CI
+**Observability & CI:** Prometheus, Grafana, ELK, CI/CD, Jenkins, Git, Docker
+**Also worked with:** Angular (v7–v20), Next.js (2019–2020), Node.js, Java / Spring, PHP / Laravel, RabbitMQ, PostgreSQL, MySQL
+**AI tooling:** Claude Code, MCP servers, AI skills for team workflows, reviewing generated code
 
 ---
 
@@ -48,56 +43,68 @@ Senior React engineer with **13+ years of commercial web development**, speciali
 ### Senior Frontend Developer — CIAN
 *Jan 2024 – Present · Moscow / Remote*
 
-- Building and maintaining fintech frontend applications in React + TypeScript
-- Configured alerting and defined business SLOs for monitoring (Prometheus / Grafana / ELK): availability and key product-metric tracking
-- Products with tens of screens used by thousands of users
-- Angular (v7–v20) legacy support where needed; Scrum, code reviews, testing
+SmartDeal moved to CIAN and I continued working on it. Since February 2026 I also lead the team: line manager of 5 people (2 frontend developers, iOS, Flutter, QA), technical direction for three frontend applications and a mobile app.
 
-### Team Lead Frontend / Software Developer — SmartDeal.pro
-*2021 – Jan 2024 · Moscow / Remote*
+**Automated frontend testing (2026)**
 
-- Led the frontend team for high-tech banking-sector products
-- Designed large-application architecture and a reusable component design system
-- React performance optimization: profiling, eliminating unnecessary re-renders, code splitting
-- Server-state management with React Query (caching, background refetching)
-- Migrated frontend modules to React + TypeScript; 3+ years of long-term product development
-- Owned delivery: Scrum/Demo/Retro, estimations, code reviews, unit & E2E testing
-- **Stack:** React / Redux / React Query, TypeScript, Angular 9/10, Git, Jira
+- Audited the tests of two React SPAs: 68% of test files were smoke tests with no assertions, line coverage was inflated by import side effects, and CI time went into building the import graph rather than running tests
+- Split Vitest into a fast (non-isolated) and an isolated project and tuned Jenkins agent resources — in an experiment, run time per shard dropped by 59% (61 → 25 s) and the memory limit went from 6 to 3 GB; moved full coverage and mutation testing to a separate post-release master build
+- Rewrote smoke tests for critical scenarios as behavioral tests (smoke-only files 79 → 34, none left in critical scenarios); covered signing, e-signature issuance, state-fee and authorization sagas with 113 tests (previously 2 test files for 322 saga files); wrote 187 first-wave tests for the admin app. The tests surfaced defects in critical scenarios
+- Introduced incremental mutation testing with Stryker for 11 critical modules: baseline mutation score 35.8%, incremental runs of 3–7 minutes instead of 29; tests for surviving mutants raised the score for INN / SNILS / OGRN validation from 66.7% to 88.6%
+- Added a 70% changed-lines coverage check in both SPAs, a lint rule banning tests without assertions, the team's first frontend Definition of Done, a review checklist and an AI skill for writing unit tests; verified results with QA and handed the standard over to the team
+
+**Product engineering and leadership**
+
+- Build fintech applications in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users, 2–3 releases a month; automated formal document generation with a Node.js pipeline
+- Configured alerting and business SLOs in Prometheus / Grafana / ELK and rolled out a single frontend logging contract across several applications; worked with SRE on on-call rotations and automated postmortems
+- Wrote and defended an ADR for a multilingual public website (SSR microservice vs static generation); the chosen option without a server runtime was implemented and the site is live
+- Led the rewrite of the SmartDeal mobile app from React Native (the first version I built myself) to native iOS and Flutter to improve CryptoPro DSS integration; the app has been fully rewritten and released
+- Introduced frontend/backend API contract agreement through a Decision Record Log and Definition of Ready/Done checkpoints with QA; after pilots they became the team standard
+
+### Frontend Developer → Team Lead Frontend — SmartDeal.pro
+*2021 – Jan 2024 · Moscow / Remote · team lead since 2022*
+
+- Designed the architecture of a large React application and a reusable component design system; migrated frontend modules to React + TypeScript
+- Optimized React performance: profiling, eliminating unnecessary re-renders, code splitting
+- Set up server-state management with React Query: caching and background refetching
+- Personally built the SmartDeal electronic-signature app in React Native for iOS and Android with CryptoPro DSS integration: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal)
+- Joined a ~15-person product team as its only frontend developer; became team lead in 2022 when frontend grew to 3 people
 
 ### Frontend Engineer — Dinav Oy
 *2020 – 2021 · Finland / Remote*
 
-- Developed UI for radar and situational-awareness systems in React
-- Real-time streaming data visualization in React via WebSocket and WebGL
-- Render performance optimization for high-frequency data streams
-- Event-driven architecture with RabbitMQ; unit testing
+- Built React interfaces for radar and situational-awareness systems
+- Implemented real-time visualization of high-frequency data streams with WebSocket and WebGL and optimized rendering performance
+- Worked with an event-driven architecture on RabbitMQ; covered functionality with unit tests
 
 ### Contract Projects (Freelance)
 *2019 – 2020 · Remote*
 
-Independent contracts for clients across different countries and domains:
-
-- **Dislang** *(Latvia)* — transport / maritime logs: React/Redux, TypeScript, Git, Unit/E2E
-- **Medacom Technology** *(USA)* — trade-sector products: Angular 7/8, React, Next.js, TypeScript, Java/Spring, CI
+- **Medacom Technology (USA):** trade-sector products — frontend in Angular, React and Next.js (TypeScript), backend in Java / Spring
+- **Dislang (Latvia):** transport and maritime logs — React / Redux, TypeScript, unit and E2E tests
 
 ### Software Web Developer — Lanit-Tercom
 *May 2016 – Nov 2019 · Saint Petersburg*
 
-- Projects: EMIAS / GPN / MDClone and others
-- React/Redux, Angular, TypeScript, Java/Spring; Scrum, code reviews, unit & E2E testing
+- Built the frontend of medical and industrial systems (EMIAS, GPN, MDClone and others) in Angular, React / Redux and TypeScript; code review, unit and E2E testing
 
 ### Software Web Developer — Electronic Components Ltd.
 *Jan 2012 – May 2016 · Saint Petersburg*
 
-- Built and maintained an e-commerce CRM system
-- **Stack:** PHP 5.3–5.6, Laravel, SQL/MySQL/PostgreSQL, native JS, jQuery, Vue
+- Built and maintained an e-commerce CRM in PHP / Laravel with MySQL and PostgreSQL, UI in JavaScript / jQuery / Vue
+
+---
+
+## Personal Projects
+
+- **MCP servers for Jira and Confluence** — TypeScript / Node.js npm packages connecting AI assistants to corporate services: [Jira MCP](https://www.npmjs.com/package/@apo100l/mcp-jira-server) · [Confluence MCP](https://www.npmjs.com/package/@apo100l/mcp-conf-server)
+- **Vigil** — local-first application security scanner: Python CLI with OSS scanners in Docker and SARIF reports, plus a Claude Code workflow that validates findings. [GitHub](https://github.com/apo100l/vigil)
 
 ---
 
 ## Independent Practice
 
-**Sole proprietor / independent contractor** — web development & technical consulting
-Code audits, performance optimization, and AI-assisted engineering for business clients.
+**Self-employed Web Developer & Technical Consultant** — code audits, performance optimization and AI-assisted engineering for business clients.
 
 ---
 
