@@ -21,7 +21,10 @@ Dependencies are pinned in package.json and package-lock.json; use `npm ci`.
   robots and sitemap. Only `dist/` is uploaded; never publish the repository root.
 - `scripts/build-og.js` (`npm run og`): renders `og-ru.png` / `og-en.png` with headless
   Chrome. Keep banner text in sync with the CV headline and bump `?v=` in `ogImage`.
-- `docs/`: CV Markdown; only `CV_RU` and `CV_EN` exist and are wired into the site.
+- `docs/`: CV Markdown; only `CV_RU` and `CV_EN` exist and are wired into the site. They are
+  **generated** from the Obsidian vault folder `Резюме` (single source of truth) by
+  `scripts/build-cv.js` (`npm run cv`, `-- --check` to verify, `CV_VAULT` overrides the path).
+  Do not edit `docs/*.md` by hand: change the vault notes, run `npm run cv`, commit `docs/`.
 - `public_html/assets/`: existing CSS, fonts, images, tiny print script.
 - `public_html/robots.txt`, `public_html/sitemap.xml`: production-domain URLs.
 - `test/`: Node built-in test runner integration and content tests.

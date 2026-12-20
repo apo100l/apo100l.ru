@@ -62,14 +62,18 @@ npm test
 | `src/server.js` | Запуск HTTP-сервера и корректное завершение |
 | `src/app.js` | Express: маршруты, cookie, редиректы, заголовки, статика |
 | `src/content.js` | Markdown, переводы, SEO и JSON-LD |
+| `scripts/build-cv.js` | Сборка `docs/` из Obsidian-хранилища (`npm run cv`) |
 | `src/page.js` | React-компоненты документа и серверный рендеринг |
-| `docs/` | Исходники CV; публичны только RU и EN через скачивание |
+| `docs/` | CV RU/EN, генерируются из Obsidian (`npm run cv`); публичны через скачивание |
 | `public_html/assets/` | CSS, шрифты, изображения и скрипт печати |
 | `public_html/sitemap.xml`, `public_html/robots.txt` | Индексация production-домена |
 | `test/` | Тесты HTTP, SSR, SEO и обработки Markdown |
 
-Для изменения CV правьте `Aleksandr_Apostol_CV_RU.md` и
-`Aleksandr_Apostol_CV_EN.md`; изменения кода не требуются. Для нового языка обновите `languages`,
+Источник правды для CV — папка `Резюме` в Obsidian-хранилище
+(`/Volumes/app/obsidian/@po100l/Резюме`, путь меняется через `CV_VAULT`).
+`docs/Aleksandr_Apostol_CV_RU.md` и `_EN.md` генерируются командой `npm run cv`
+и руками не правятся; `npm run cv -- --check` проверяет, что `docs/` совпадает
+с хранилищем. Порядок: правка заметок → `npm run cv` → коммит `docs/`; изменения кода не требуются. Для нового языка обновите `languages`,
 переводы в `src/content.js`, маршруты в `src/app.js` и sitemap.
 
 React-компоненты используют `createElement`, поэтому JSX-компилятор и сборка
