@@ -21,8 +21,7 @@ Dependencies are pinned in package.json and package-lock.json; use `npm ci`.
   robots and sitemap. Only `dist/` is uploaded; never publish the repository root.
 - `scripts/build-og.js` (`npm run og`): renders `og-ru.png` / `og-en.png` with headless
   Chrome. Keep banner text in sync with the CV headline and bump `?v=` in `ogImage`.
-- `docs/`: CV Markdown; only RU and EN are wired into the site. MASTER_RU and
-  EN_React are reference documents and must not be exposed as static files.
+- `docs/`: CV Markdown; only `CV_RU` and `CV_EN` exist and are wired into the site.
 - `public_html/assets/`: existing CSS, fonts, images, tiny print script.
 - `public_html/robots.txt`, `public_html/sitemap.xml`: production-domain URLs.
 - `test/`: Node built-in test runner integration and content tests.

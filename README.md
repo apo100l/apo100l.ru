@@ -68,9 +68,8 @@ npm test
 | `public_html/sitemap.xml`, `public_html/robots.txt` | Индексация production-домена |
 | `test/` | Тесты HTTP, SSR, SEO и обработки Markdown |
 
-`Aleksandr_Apostol_CV_EN_React.md` и `Aleksandr_Apostol_CV_MASTER_RU.md` остаются
-справочными документами и не подключены к сайту. Для изменения CV правьте RU/EN
-Markdown; изменения кода не требуются. Для нового языка обновите `languages`,
+Для изменения CV правьте `Aleksandr_Apostol_CV_RU.md` и
+`Aleksandr_Apostol_CV_EN.md`; изменения кода не требуются. Для нового языка обновите `languages`,
 переводы в `src/content.js`, маршруты в `src/app.js` и sitemap.
 
 React-компоненты используют `createElement`, поэтому JSX-компилятор и сборка
