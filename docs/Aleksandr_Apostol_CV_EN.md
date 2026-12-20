@@ -13,7 +13,7 @@ React / TypeScript · Frontend Architecture · Quality & Testing · Fintech · T
 
 Senior Frontend Engineer and Frontend Tech Lead: **14+ years of commercial software development**, about 10 of them in frontend. Main stack: **React / TypeScript**.
 
-I have been developing SmartDeal since 2021: I joined as its only frontend developer and became team lead in 2022. At CIAN I lead a team of 5 (frontend, iOS, Flutter, QA) and own the technical direction of three frontend applications and a mobile app. I combine leadership with hands-on development: in 2026 I rebuilt frontend testing in two SPAs, replacing assertion-free smoke tests with behavioral tests in critical flows; the mutation score of the INN / SNILS / OGRN validators rose from 66.7% to 88.6%.
+I have been developing SmartDeal since 2021: I joined as its only frontend developer and became team lead in 2022. At CIAN I lead a team of 5 (frontend, iOS, Flutter, QA) and own the technical direction of three frontend applications and a mobile app. I combine leadership with hands-on development: in 2026 I rebuilt frontend testing in two SPAs; the mutation score of identifier validators rose from 66.7% to 88.6%.
 
 ---
 
@@ -24,16 +24,16 @@ I have been developing SmartDeal since 2021: I joined as its only frontend devel
 
 The SmartDeal product moved to CIAN and I continued working on it. Official title: Senior Frontend Developer. Since January 2024 — frontend tech lead for SmartDeal; **since February 2026** — team lead and line manager of 5 people (2 frontend developers, iOS, Flutter, QA), technical direction for three frontend applications and a mobile app, working with SRE and platform teams.
 
-**Quality and reliability**
-
-- Rebuilt frontend testing in two SPAs (2026). An audit showed that 68% of test files were smoke tests with no assertions; in critical flows (signing, e-signature issuance, state fee, authorization) replaced them with behavioral tests — smoke-only files went from 79 to 34, and the new checks surfaced defects. Mutation testing (Stryker): the mutation score of the INN / SNILS / OGRN validators rose from 66.7% to 88.6%
-- Split CI tests into a fast non-isolated suite and an isolated suite for tests with shared state (in an experiment with isolation disabled, a shard ran in 25 s instead of 61 s) and reduced the test stage memory limit from 6 to 3 GB; introduced a team testing standard: a changed-lines coverage check (70% threshold), a lint rule banning tests without assertions, the first frontend Definition of Done, a review checklist and an AI skill for unit tests; verified the results with QA and handed the standard over to the team
-- Configured alerting and business SLOs in Prometheus / Grafana / ELK and rolled out a single frontend logging contract across several applications within security and network-connectivity constraints: incidents and defects are more often detected before customers report them. Worked with SRE and platform teams to introduce on-call rotations and automate postmortems
-
 **Development and products**
 
 - Launched CIAN's [electronic deal registration page](https://www.cian.ru/registraciya-sdelki) on cian.ru — a React SSR frontend microservice: led the team (a frontend developer and a QA engineer, working with a product owner) and contributed frontend code; wrote 15 Playwright E2E tests running in CI and set up SLI/SLO and alerts in ELK
 - Build fintech applications for SmartDeal in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users. Led the rewrite of the SmartDeal mobile app from React Native to Objective-C (iOS) and Flutter (Android); the native version works more reliably with the CryptoPro DSS SDK. The app is released: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal). I built the first React Native version myself
+
+**Quality and reliability**
+
+- Rebuilt frontend testing in two SPAs (2026). An audit showed that 68% of test files were smoke tests with no assertions; in critical flows (signing, e-signature issuance, state fee, authorization) replaced them with behavioral tests — smoke-only files went from 79 to 34, and the new checks surfaced defects. Mutation testing (Stryker): the mutation score of the INN / SNILS / OGRN validators rose from 66.7% to 88.6%
+- Split CI tests into a fast non-isolated suite and an isolated suite for tests with shared state (in an experiment with isolation disabled, a shard ran in 25 s instead of 61 s) and reduced the test stage memory limit from 6 to 3 GB. Introduced a team testing standard — a changed-lines coverage check (70% threshold), a lint rule banning tests without assertions, the first frontend Definition of Done — and handed it over to the team
+- Configured alerting and business SLOs in Prometheus / Grafana / ELK and rolled out a single frontend logging contract across several applications within security and network-connectivity constraints: incidents and defects are more often detected before customers report them. Worked with SRE and platform teams to introduce on-call rotations and automate postmortems
 
 **Technical decisions and leadership**
 
@@ -79,7 +79,7 @@ The SmartDeal product moved to CIAN and I continued working on it. Official titl
 - **Architecture & quality:** large-SPA architecture, design systems, performance profiling, `ADR`, `Code Review`, `Vitest`, `Playwright`, `Unit / E2E`, mutation testing (`Stryker`).
 - **Leadership & delivery:** line management, 1:1s and SBI feedback, performance reviews, hiring, quarterly planning, `DoR / DoD`, Decision Record Log, cross-team coordination.
 - **Observability & infrastructure:** `Prometheus`, `Grafana`, `ELK`, SLOs and alerting, on-call and postmortems, `CI/CD`, `Jenkins`, `Git`, `Docker`.
-- **Backend:** `Node.js`, `Java / Spring`, `PHP / Laravel`, `REST APIs`, `RabbitMQ`, `PostgreSQL`, `MySQL`.
+- **Backend:** `Node.js`, `Java / Spring`, `PHP / Laravel`, `RabbitMQ`, `PostgreSQL`, `MySQL`.
 - **AI tooling:** `Claude Code`, `MCP`, AI skills for the team, reviewing generated code.
 
 ---
