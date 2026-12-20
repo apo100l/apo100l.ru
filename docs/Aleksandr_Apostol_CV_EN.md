@@ -2,6 +2,7 @@
 
 **Senior Frontend Engineer / Frontend Tech Lead**
 React / TypeScript · Frontend Architecture · Quality & Testing · Fintech · Technical Leadership
+📍 Remote · UTC+4 · flexible hours, overlap with CET/EET
 
 📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
 📞 +7 911 024 94 04 · +995 595 004 964
@@ -12,7 +13,7 @@ React / TypeScript · Frontend Architecture · Quality & Testing · Fintech · T
 
 Senior Frontend Engineer and Frontend Tech Lead: **14+ years of commercial software development**, about 10 of them in frontend. Main stack: **React / TypeScript**.
 
-I have been developing SmartDeal since 2021: I joined as its only frontend developer and became team lead in 2022. At CIAN I lead a team of 5 (frontend, iOS, Flutter, QA) and own the technical direction of three frontend applications and a mobile app. I combine leadership with hands-on development, focusing on architecture, automated testing and application reliability.
+I have been developing SmartDeal since 2021: I joined as its only frontend developer and became team lead in 2022. At CIAN I lead a team of 5 (frontend, iOS, Flutter, QA) and own the technical direction of three frontend applications and a mobile app. I combine leadership with hands-on development: in 2026 I rebuilt frontend testing in two SPAs, replacing assertion-free smoke tests with behavioral tests in critical flows; the mutation score of the INN / SNILS / OGRN validators rose from 66.7% to 88.6%.
 
 ---
 
@@ -32,13 +33,11 @@ The SmartDeal product moved to CIAN and I continued working on it. Official titl
 **Development and products**
 
 - Launched CIAN's [electronic deal registration page](https://www.cian.ru/registraciya-sdelki) on cian.ru — a React SSR frontend microservice: led the team (a frontend developer and a QA engineer, working with a product owner) and contributed frontend code; wrote 15 Playwright E2E tests running in CI and set up SLI/SLO and alerts in ELK
-- Build fintech applications for SmartDeal in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users; automated formal document generation with a Node.js pipeline, reducing manual work for support and accounting
-- Led the full rewrite of the SmartDeal mobile app from React Native to Objective-C (iOS) and Flutter (Android); the native version works more reliably with the CryptoPro DSS SDK. The app is released: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal). I built the first React Native version myself
+- Build fintech applications for SmartDeal in React / TypeScript and Angular (v7–v20): tens of screens, thousands of users. Led the rewrite of the SmartDeal mobile app from React Native to Objective-C (iOS) and Flutter (Android); the native version works more reliably with the CryptoPro DSS SDK. The app is released: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal). I built the first React Native version myself
 
 **Technical decisions and leadership**
 
-- Wrote and defended an ADR for a multilingual public website (the option without a server runtime was chosen over an SSR microservice; implemented, the site is live); introduced frontend/backend API contract agreement through a Decision Record Log and, together with QA, Definition of Ready/Done checkpoints that became the team standard after pilots
-- Run 1:1s, retrospectives and demos and give regular feedback; led two performance review cycles, take part in hiring and quarterly planning; distributed ownership areas to reduce dependence on individual team members
+- Wrote and defended an ADR for a multilingual public website (the option without a server runtime was chosen over an SSR microservice; implemented, the site is live); introduced API contract agreement through a Decision Record Log and, together with QA, Definition of Ready/Done checkpoints that became the team standard. Run 1:1s, retrospectives and demos, led two performance review cycles, take part in hiring and quarterly planning
 
 ### Frontend Developer → Team Lead Frontend — SmartDeal.pro
 *2021 – Jan 2024 · Moscow / Remote · team lead since 2022*

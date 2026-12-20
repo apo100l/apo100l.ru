@@ -2,6 +2,7 @@
 
 **Senior Frontend Engineer / Frontend Tech Lead**
 React / TypeScript · Архитектура frontend-приложений · Качество и тестирование · Fintech · Техническое лидерство
+📍 Remote · UTC+4 · гибкий график, пересечение с CET/EET
 
 📧 my@apo100l.ru · 💬 [Telegram](https://t.me/apo100l_a) · 🔗 [LinkedIn](https://www.linkedin.com/in/aleksandr-apostol-011837131/)
 📞 +7 911 024 94 04 · +995 595 004 964
@@ -12,7 +13,7 @@ React / TypeScript · Архитектура frontend-приложений · К
 
 Senior Frontend Engineer и Frontend Tech Lead: **14+ лет коммерческой разработки**, около 10 из них — во frontend. Основной стек — **React / TypeScript**.
 
-Развиваю SmartDeal с 2021 года: пришёл единственным frontend-разработчиком, в 2022 году стал тимлидом. В ЦИАН руковожу командой из 5 человек (frontend, iOS, Flutter, QA) и отвечаю за техническое направление трёх frontend-приложений и мобильного приложения. Совмещаю руководство с разработкой; основные направления — архитектура, автоматическое тестирование и надёжность приложений.
+Развиваю SmartDeal с 2021 года: пришёл единственным frontend-разработчиком, в 2022 году стал тимлидом. В ЦИАН руковожу командой из 5 человек (frontend, iOS, Flutter, QA) и отвечаю за техническое направление трёх frontend-приложений и мобильного приложения. Совмещаю руководство с разработкой: в 2026 году перестроил frontend-тестирование двух SPA — в критичных сценариях заменил smoke-тесты без проверок поведенческими, mutation score валидаторов ИНН / СНИЛС / ОГРН вырос с 66,7% до 88,6%.
 
 ---
 
@@ -32,13 +33,11 @@ Senior Frontend Engineer и Frontend Tech Lead: **14+ лет коммерчес�
 **Разработка и продукты**
 
 - Запустили на cian.ru страницу [электронной регистрации сделок](https://www.cian.ru/registraciya-sdelki) — frontend-микросервис на React SSR: руководил командой (frontend-разработчик и QA, вместе с product owner) и сам разрабатывал; написал 15 E2E-тестов на Playwright с запуском в CI, настроил SLI/SLO и алерты в ELK
-- Разрабатываю fintech-приложения SmartDeal на React / TypeScript и Angular (7–20): десятки экранов, тысячи пользователей; автоматизировал генерацию формальных документов через Node.js-пайплайн, сократив ручную работу поддержки и бухгалтерии
-- Под моим руководством мобильное приложение SmartDeal полностью переписано с React Native на Objective-C (iOS) и Flutter (Android): нативная версия стабильнее работает с SDK КриптоПро DSS. Приложение опубликовано: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal). Первую версию на React Native разработал сам
+- Разрабатываю fintech-приложения SmartDeal на React / TypeScript и Angular (7–20): десятки экранов, тысячи пользователей. Под моим руководством мобильное приложение SmartDeal переписано с React Native на Objective-C (iOS) и Flutter (Android): нативная версия стабильнее работает с SDK КриптоПро DSS. Приложение опубликовано: [App Store](https://apps.apple.com/ru/app/smartdeal-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B4%D0%B5%D0%BB%D0%BE%D0%BA/id1633996616) · [Google Play](https://play.google.com/store/apps/details?id=ru.practus.smartdeal) · [RuStore](https://www.rustore.ru/catalog/app/ru.practus.smartdeal). Первую версию на React Native разработал сам
 
 **Технические решения и руководство**
 
-- Подготовил и защитил ADR по архитектуре многоязычного публичного сайта (выбран вариант без серверного runtime вместо SSR-микросервиса; реализован, сайт опубликован); ввёл согласование API-контрактов frontend и backend через Decision Record Log и вместе с QA — контрольные точки DoR/DoD, ставшие после пилотов стандартом команды
-- Провожу 1:1, ретроспективы и демо, даю регулярную обратную связь; провёл два цикла performance review, участвую в найме и квартальном планировании; распределил зоны ответственности, чтобы снизить зависимость от отдельных участников
+- Подготовил и защитил ADR по архитектуре многоязычного публичного сайта (выбран вариант без серверного runtime вместо SSR-микросервиса; реализован, сайт опубликован); ввёл согласование API-контрактов через Decision Record Log и вместе с QA — контрольные точки DoR/DoD, ставшие стандартом команды. Провожу 1:1, ретроспективы и демо, провёл два цикла performance review, участвую в найме и квартальном планировании
 
 ### Frontend-разработчик → Team Lead Frontend — SmartDeal.pro
 *2021 – Янв 2024 · Москва / Remote · тимлид с 2022*
