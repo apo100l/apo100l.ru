@@ -22,7 +22,7 @@ I have been developing SmartDeal since 2021: I joined as its only frontend devel
 ### Senior Frontend Developer — CIAN
 *Jan 2024 – Present · Moscow / Remote*
 
-The SmartDeal product moved to CIAN and I continued working on it. Official title: Senior Frontend Developer. Since January 2024 — frontend tech lead for SmartDeal; **since February 2026** — team lead and line manager of 5 people (2 frontend developers, iOS, Flutter, QA), technical direction for three frontend applications and a mobile app, working with SRE and platform teams.
+The SmartDeal product moved to CIAN and I continued working on it. Official title: Senior Frontend Developer. Since January 2024 — frontend tech lead for SmartDeal; **since February 2026** — team lead and line manager of 5 people (2 frontend developers, iOS, Flutter, QA), technical direction for three frontend applications and a mobile app, working with SRE and platform teams. Team result for SmartDeal frontend epics (17 closed in Q2 2026, 11 in Q3): median time from development start to done fell from 64 to 29 days, and the share closed by the original due date rose from 41% to 70%.
 
 **Development and products**
 
